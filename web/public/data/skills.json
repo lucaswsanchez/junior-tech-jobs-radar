@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-27T19:22:50.400528Z",
+ "generated_at": "2026-11-28T17:58:40.036754Z",
  "top_n": 15,
  "overall": [
   {
    "name": "Data Annotation",
    "category": "AI & ML",
-   "count": 19,
-   "pct": 17.9
+   "count": 18,
+   "pct": 17.0
   },
   {
    "name": "SQL",
@@ -442,20 +442,20 @@
    {
     "name": "Data Annotation",
     "category": "AI & ML",
-    "count": 15,
-    "pct": 83.3
+    "count": 14,
+    "pct": 82.4
    },
    {
     "name": "Prompt Engineering",
     "category": "AI & ML",
     "count": 2,
-    "pct": 11.1
+    "pct": 11.8
    },
    {
     "name": "Machine Learning",
     "category": "AI & ML",
     "count": 1,
-    "pct": 5.6
+    "pct": 5.9
    }
   ],
   "Admin/VA": [
@@ -463,91 +463,91 @@
     "name": "Excel",
     "category": "Data & BI",
     "count": 6,
-    "pct": 26.1
+    "pct": 25.0
    },
    {
     "name": "Help Desk Tools",
     "category": "IT & Support",
     "count": 3,
-    "pct": 13.0
+    "pct": 12.5
    },
    {
     "name": "Google Sheets",
     "category": "Data & BI",
     "count": 2,
-    "pct": 8.7
+    "pct": 8.3
    },
    {
     "name": "Linux",
     "category": "Cloud & DevOps",
     "count": 2,
-    "pct": 8.7
+    "pct": 8.3
    },
    {
     "name": "Agile/Scrum",
     "category": "Tools & Practices",
     "count": 1,
-    "pct": 4.3
+    "pct": 4.2
    },
    {
     "name": "CSS",
     "category": "Frontend",
     "count": 1,
-    "pct": 4.3
+    "pct": 4.2
    },
    {
     "name": "Data Annotation",
     "category": "AI & ML",
     "count": 1,
-    "pct": 4.3
+    "pct": 4.2
    },
    {
     "name": "Git",
     "category": "Tools & Practices",
     "count": 1,
-    "pct": 4.3
+    "pct": 4.2
    },
    {
     "name": "HTML",
     "category": "Frontend",
     "count": 1,
-    "pct": 4.3
+    "pct": 4.2
    },
    {
     "name": "Kubernetes",
     "category": "Cloud & DevOps",
     "count": 1,
-    "pct": 4.3
+    "pct": 4.2
    },
    {
     "name": "MySQL",
     "category": "Databases",
     "count": 1,
-    "pct": 4.3
+    "pct": 4.2
    },
    {
     "name": "PHP",
     "category": "Languages",
     "count": 1,
-    "pct": 4.3
+    "pct": 4.2
    },
    {
     "name": "SAP",
     "category": "Tools & Practices",
     "count": 1,
-    "pct": 4.3
+    "pct": 4.2
    },
    {
     "name": "Statistics",
     "category": "Data & BI",
     "count": 1,
-    "pct": 4.3
+    "pct": 4.2
    },
    {
     "name": "Windows",
     "category": "IT & Support",
     "count": 1,
-    "pct": 4.3
+    "pct": 4.2
    }
   ],
   "Other": [

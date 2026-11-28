@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-27T19:22:50.400528Z",
+ "generated_at": "2026-11-28T17:58:40.036754Z",
  "active_window_days": 7,
  "totals": {
   "active_jobs": 106,
-  "new_last_7_days": 25,
+  "new_last_7_days": 41,
   "pct_english": 86.8,
   "pct_remote": 100.0,
   "sources": 4,
-  "tracked_all_time": 115
+  "tracked_all_time": 117
  },
  "by_role": [
   {
@@ -28,11 +28,11 @@
   },
   {
    "name": "AI/Annotation",
-   "count": 18
+   "count": 17
   },
   {
    "name": "Admin/VA",
-   "count": 23
+   "count": 24
   },
   {
    "name": "Other",
@@ -52,11 +52,11 @@
  "by_location_scope": [
   {
    "name": "Argentina",
-   "count": 60
+   "count": 61
   },
   {
    "name": "Worldwide",
-   "count": 43
+   "count": 42
   },
   {
    "name": "LATAM",
@@ -138,45 +138,45 @@
   },
   {
    "week": "2026-11-16",
-   "count": 78
+   "count": 62
   },
   {
    "week": "2026-11-23",
-   "count": 15
+   "count": 33
   }
  ],
  "last_run": {
-  "started_at": "2026-11-27T19:21:15.952149Z",
-  "finished_at": "2026-11-27T19:22:50.280383Z",
+  "started_at": "2026-11-28T17:57:05.321143Z",
+  "finished_at": "2026-11-28T17:58:39.894861Z",
   "status": "success",
-  "fetched": 874,
+  "fetched": 888,
   "kept": 94,
-  "inserted": 1,
-  "updated": 93,
+  "inserted": 2,
+  "updated": 92,
   "rejected": {
    "duplicate": 47,
-   "seniority": 638,
-   "location": 29,
-   "not_tech": 66
+   "seniority": 650,
+   "location": 30,
+   "not_tech": 67
   },
   "source_stats": {
    "Get on Board": {
-    "fetched": 178,
+    "fetched": 179,
     "kept": 3
    },
    "Himalayas": {
-    "fetched": 452,
+    "fetched": 450,
     "kept": 85
    },
    "Remotive": {
-    "fetched": 17,
+    "fetched": 16,
     "kept": 1
    },
    "RemoteOK": {
     "fetched": 100
    },
    "Jobicy": {
-    "fetched": 127,
+    "fetched": 143,
     "kept": 5
    }
   },
