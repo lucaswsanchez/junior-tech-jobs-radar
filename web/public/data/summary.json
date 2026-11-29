@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-28T17:58:40.036754Z",
+ "generated_at": "2026-11-29T18:33:09.719674Z",
  "active_window_days": 7,
  "totals": {
-  "active_jobs": 106,
-  "new_last_7_days": 41,
-  "pct_english": 86.8,
+  "active_jobs": 105,
+  "new_last_7_days": 35,
+  "pct_english": 86.7,
   "pct_remote": 100.0,
   "sources": 4,
   "tracked_all_time": 117
@@ -28,7 +28,7 @@
   },
   {
    "name": "AI/Annotation",
-   "count": 17
+   "count": 16
   },
   {
    "name": "Admin/VA",
@@ -42,7 +42,7 @@
  "by_language": [
   {
    "name": "en",
-   "count": 92
+   "count": 91
   },
   {
    "name": "es",
@@ -60,13 +60,13 @@
   },
   {
    "name": "LATAM",
-   "count": 3
+   "count": 2
   }
  ],
  "by_seniority": [
   {
    "name": "Entry level",
-   "count": 102
+   "count": 101
   },
   {
    "name": "Junior",
@@ -81,7 +81,7 @@
   },
   {
    "name": "Jobicy",
-   "count": 7,
+   "count": 6,
    "url": "https://jobicy.com"
   },
   {
@@ -146,16 +146,16 @@
   }
  ],
  "last_run": {
-  "started_at": "2026-11-28T17:57:05.321143Z",
-  "finished_at": "2026-11-28T17:58:39.894861Z",
+  "started_at": "2026-11-29T18:31:33.669904Z",
+  "finished_at": "2026-11-29T18:33:09.579997Z",
   "status": "success",
-  "fetched": 888,
-  "kept": 94,
-  "inserted": 2,
+  "fetched": 891,
+  "kept": 92,
+  "inserted": 0,
   "updated": 92,
   "rejected": {
-   "duplicate": 47,
-   "seniority": 650,
+   "duplicate": 48,
+   "seniority": 654,
    "location": 30,
    "not_tech": 67
   },
@@ -166,7 +166,7 @@
    },
    "Himalayas": {
     "fetched": 450,
-    "kept": 85
+    "kept": 84
    },
    "Remotive": {
     "fetched": 16,
@@ -176,8 +176,8 @@
     "fetched": 100
    },
    "Jobicy": {
-    "fetched": 143,
-    "kept": 5
+    "fetched": 146,
+    "kept": 4
    }
   },
   "errors": []

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T17:58:40.036754Z",
- "count": 106,
+ "generated_at": "2026-11-29T18:33:09.719674Z",
+ "count": 105,
  "jobs": [
   {
    "id": "d57430b22c594728",
@@ -41,10 +41,10 @@
    ]
   },
   {
-   "id": "3c4b2e5398f7d3d3",
-   "title": "Korean Language Data Contributor (Multimodal) – Freelance AI Trainer Project",
+   "id": "5ccdffd7227a6880",
+   "title": "Portuguese Language Data Contributor (Multimodal) – Freelance AI Trainer Project",
    "company": "Invisible Technologies",
-   "url": "https://himalayas.app/companies/inv/jobs/korean-language-data-contributor-multimodal-freelance-ai-trainer-project?utm_source=api",
+   "url": "https://himalayas.app/companies/inv/jobs/portuguese-language-data-contributor-multimodal-freelance-ai-trainer-project?utm_source=api",
    "source": "Himalayas",
    "source_url": "https://himalayas.app",
    "location": "Worldwide",
@@ -61,10 +61,10 @@
    ]
   },
   {
-   "id": "5ccdffd7227a6880",
-   "title": "Portuguese Language Data Contributor (Multimodal) – Freelance AI Trainer Project",
+   "id": "3c4b2e5398f7d3d3",
+   "title": "Korean Language Data Contributor (Multimodal) – Freelance AI Trainer Project",
    "company": "Invisible Technologies",
-   "url": "https://himalayas.app/companies/inv/jobs/portuguese-language-data-contributor-multimodal-freelance-ai-trainer-project?utm_source=api",
+   "url": "https://himalayas.app/companies/inv/jobs/korean-language-data-contributor-multimodal-freelance-ai-trainer-project?utm_source=api",
    "source": "Himalayas",
    "source_url": "https://himalayas.app",
    "location": "Worldwide",
@@ -1794,23 +1794,6 @@
     "Python",
     "Statistics"
    ]
-  },
-  {
-   "id": "f4ec6cfcfb2106b9",
-   "title": "Video Collection (LATAM) - Freelance AI Trainer Project",
-   "company": "Invisible Technologies",
-   "url": "https://jobicy.com/jobs/149160-video-collection-latam-freelance-ai-trainer-project",
-   "source": "Jobicy",
-   "source_url": "https://jobicy.com",
-   "location": "LATAM",
-   "location_scope": "LATAM",
-   "remote": true,
-   "role_type": "AI/Annotation",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-16T03:05:34Z",
-   "first_seen_at": "2026-11-19T17:00:34.033337Z",
-   "skills": []
   },
   {
    "id": "c7fef4f4ca22a5dd",
