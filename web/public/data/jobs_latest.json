@@ -1,7 +1,65 @@
 {
- "generated_at": "2026-11-29T18:33:09.719674Z",
- "count": 105,
+ "generated_at": "2026-11-30T23:09:38.079471Z",
+ "count": 106,
  "jobs": [
+  {
+   "id": "c4fdfbb0f4418647",
+   "title": "CPT-11092 Bookkeeping & Administrative Support Virtual Assistant",
+   "company": "20four7VA",
+   "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11092-bookkeeping-administrative-support-virtual-assistant?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-30T17:55:16Z",
+   "first_seen_at": "2026-11-30T23:08:03.496311Z",
+   "skills": [
+    "Excel"
+   ]
+  },
+  {
+   "id": "e4801bce7754482f",
+   "title": "Analista de sistemas Jr / QA Jr / Scrum Jr",
+   "company": "WebExport Sistemas y Diseño Web",
+   "url": "https://himalayas.app/companies/webexport-sistemas-y-diseno-web/jobs/analista-de-sistemas-jr-qa-jr-scrum-jr?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "QA",
+   "seniority": "Entry level",
+   "language": "es",
+   "published_at": "2026-11-30T17:10:20Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Agile/Scrum"
+   ]
+  },
+  {
+   "id": "e4f488f7d07e8927",
+   "title": "Entry-Level Remote Job - Generative AI Content Reviewer",
+   "company": "Rise Data Labs",
+   "url": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "Other",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-30T15:25:12Z",
+   "first_seen_at": "2026-11-30T23:08:03.496311Z",
+   "skills": [
+    "Data Annotation",
+    "Generative AI"
+   ]
+  },
   {
    "id": "d57430b22c594728",
    "title": "(English C1) Tier 1 Phone Support Specialist (remote, LATAM)",
@@ -221,6 +279,25 @@
    ]
   },
   {
+   "id": "a767c4b8ebfce992",
+   "title": "Language Alignment & Resource Partner (Amharic) - Freelance AI Trainer Project",
+   "company": "Invisible Technologies",
+   "url": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-amharic-freelance-ai-trainer-project?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "AI/Annotation",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-28T00:29:02Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Data Annotation"
+   ]
+  },
+  {
    "id": "779b7a6798be2a69",
    "title": "Language Alignment & Resource Partner (Gujarati) - Freelance AI Trainer Project",
    "company": "Invisible Technologies",
@@ -240,10 +317,10 @@
    ]
   },
   {
-   "id": "a767c4b8ebfce992",
-   "title": "Language Alignment & Resource Partner (Amharic) - Freelance AI Trainer Project",
+   "id": "b7c0f1de9d195c16",
+   "title": "Language Alignment & Resource Partner (Brazilian Portuguese) - Freelance AI Trai",
    "company": "Invisible Technologies",
-   "url": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-amharic-freelance-ai-trainer-project?utm_source=api",
+   "url": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-brazilian-portuguese-freelance-ai-trai?utm_source=api",
    "source": "Himalayas",
    "source_url": "https://himalayas.app",
    "location": "Worldwide",
@@ -252,8 +329,8 @@
    "role_type": "AI/Annotation",
    "seniority": "Entry level",
    "language": "en",
-   "published_at": "2026-11-28T00:29:02Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "published_at": "2026-11-28T00:29:01Z",
+   "first_seen_at": "2026-11-19T17:00:34.033337Z",
    "skills": [
     "Data Annotation"
    ]
@@ -292,25 +369,6 @@
    "language": "en",
    "published_at": "2026-11-28T00:29:01Z",
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Data Annotation"
-   ]
-  },
-  {
-   "id": "b7c0f1de9d195c16",
-   "title": "Language Alignment & Resource Partner (Brazilian Portuguese) - Freelance AI Trai",
-   "company": "Invisible Technologies",
-   "url": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-brazilian-portuguese-freelance-ai-trai?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "AI/Annotation",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-28T00:29:01Z",
-   "first_seen_at": "2026-11-19T17:00:34.033337Z",
    "skills": [
     "Data Annotation"
    ]
@@ -716,23 +774,6 @@
     "Test Automation",
     "TypeScript"
    ]
-  },
-  {
-   "id": "95b61e25aad488f9",
-   "title": "Talent Support Specialist",
-   "company": "micro1",
-   "url": "https://himalayas.app/companies/micro1/jobs/talent-support-specialist?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "IT Support",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-22T21:20:30Z",
-   "first_seen_at": "2026-11-23T21:54:21.970404Z",
-   "skills": []
   },
   {
    "id": "5c67bd143ed0b925",
@@ -1193,25 +1234,6 @@
    ]
   },
   {
-   "id": "e4801bce7754482f",
-   "title": "Analista de sistemas Jr / QA Jr / Scrum Jr",
-   "company": "WebExport Sistemas y Diseño Web",
-   "url": "https://himalayas.app/companies/webexport-sistemas-y-diseno-web/jobs/analista-de-sistemas-jr-qa-jr-scrum-jr?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "QA",
-   "seniority": "Entry level",
-   "language": "es",
-   "published_at": "2026-11-19T17:54:42Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Agile/Scrum"
-   ]
-  },
-  {
    "id": "25b50ed1d2a4f2b1",
    "title": "Business Data Support Analyst",
    "company": "World Business Lenders",
@@ -1384,6 +1406,32 @@
    "skills": []
   },
   {
+   "id": "a1c6950a62d20aff",
+   "title": "Machine Learning Analyst | 100% Remote | LATAM",
+   "company": "Prometeo Talent",
+   "url": "https://himalayas.app/companies/prometeo-talent/jobs/machine-learning-analyst-100-remote-latam?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +44 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Data",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-19T17:02:57Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "BigQuery",
+    "Machine Learning",
+    "Pandas",
+    "Python",
+    "SQL",
+    "Snowflake",
+    "Statistics",
+    "scikit-learn"
+   ]
+  },
+  {
    "id": "f1d706a0838c3d5a",
    "title": "AI Full-Stack Developer, New Grad",
    "company": "Concurrences",
@@ -1409,32 +1457,6 @@
     "LLMs",
     "Python",
     "Terraform"
-   ]
-  },
-  {
-   "id": "a1c6950a62d20aff",
-   "title": "Machine Learning Analyst | 100% Remote | LATAM",
-   "company": "Prometeo Talent",
-   "url": "https://himalayas.app/companies/prometeo-talent/jobs/machine-learning-analyst-100-remote-latam?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +44 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Data",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:02:57Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "BigQuery",
-    "Machine Learning",
-    "Pandas",
-    "Python",
-    "SQL",
-    "Snowflake",
-    "Statistics",
-    "scikit-learn"
    ]
   },
   {
