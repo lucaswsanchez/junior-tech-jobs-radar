@@ -1,7 +1,33 @@
 {
- "generated_at": "2026-12-02T07:36:48.609141Z",
- "count": 104,
+ "generated_at": "2026-12-03T12:22:13.227906Z",
+ "count": 105,
  "jobs": [
+  {
+   "id": "62ca661936bd3bec",
+   "title": "Desenvolvedor de Redes (DevNet) Júnior / Pleno",
+   "company": "Otg",
+   "url": "https://himalayas.app/companies/otg-com/jobs/desenvolvedor-de-redes-devnet-junior-pleno?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "IT Support",
+   "seniority": "Entry level",
+   "language": "es",
+   "published_at": "2026-12-02T16:47:55Z",
+   "first_seen_at": "2026-12-03T12:17:30.778324Z",
+   "skills": [
+    "AWS",
+    "Azure",
+    "GCP",
+    "Git",
+    "Linux",
+    "Networking",
+    "Python",
+    "Terraform"
+   ]
+  },
   {
    "id": "792a7c1955b22663",
    "title": "Access Control Analyst - Junior+",
