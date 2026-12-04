@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-03T12:22:13.227906Z",
- "count": 105,
+ "generated_at": "2026-12-04T18:46:16.882495Z",
+ "count": 106,
  "jobs": [
+  {
+   "id": "cd1df5f800876cd2",
+   "title": "Junior Software Engineer (Argentina)",
+   "company": "Sezzle",
+   "url": "https://himalayas.app/companies/sezzle/jobs/junior-software-engineer-argentina-3567633657?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Development",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-04T15:27:49Z",
+   "first_seen_at": "2026-12-04T18:44:46.398044Z",
+   "skills": [
+    "AWS",
+    "CI/CD",
+    "Elasticsearch",
+    "Git",
+    "Go",
+    "Kubernetes",
+    "LLMs",
+    "MySQL",
+    "PostgreSQL",
+    "Python",
+    "React",
+    "React Native",
+    "TypeScript"
+   ]
+  },
+  {
+   "id": "1a199c27a5144021",
+   "title": "AI Data Quality Analyst",
+   "company": "Alignerr",
+   "url": "https://himalayas.app/companies/alignerr/jobs/ai-data-quality-analyst?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "Data",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-03T18:30:58Z",
+   "first_seen_at": "2026-12-04T18:44:46.398044Z",
+   "skills": []
+  },
+  {
+   "id": "ad099785754a22ff",
+   "title": "Analista Junior",
+   "company": "SEK - Security Ecosystem Knowledge",
+   "url": "https://himalayas.app/companies/sek-security-ecosystem-knowledge/jobs/analista-junior?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Other",
+   "seniority": "Entry level",
+   "language": "es",
+   "published_at": "2026-12-03T05:24:04Z",
+   "first_seen_at": "2026-12-04T18:44:46.398044Z",
+   "skills": [
+    "Cybersecurity",
+    "Linux",
+    "Networking",
+    "Windows"
+   ]
+  },
   {
    "id": "62ca661936bd3bec",
    "title": "Desenvolvedor de Redes (DevNet) Júnior / Pleno",
@@ -947,32 +1017,6 @@
    ]
   },
   {
-   "id": "945d16cfe33efa2a",
-   "title": "Junior Web Developer",
-   "company": "Community Sports Partners",
-   "url": "https://himalayas.app/companies/community-sports-partners/jobs/junior-web-developer?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Development",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-21T18:08:02Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "CSS",
-    "Git",
-    "HTML",
-    "JavaScript",
-    "PHP",
-    "React",
-    "SQL",
-    "Vue"
-   ]
-  },
-  {
    "id": "b7f7b2b62dd0d8c3",
    "title": "Desarrollador Net Jr - 100% remoto",
    "company": "MindTech",
@@ -1832,25 +1876,6 @@
     "Machine Learning",
     "Python",
     "Statistics"
-   ]
-  },
-  {
-   "id": "c7fef4f4ca22a5dd",
-   "title": "Infosec Analyst I",
-   "company": "LemonTech",
-   "url": "https://www.getonbrd.com/jobs/infosec-analyst-i-lemontech-remote",
-   "source": "Get on Board",
-   "source_url": "https://www.getonbrd.com",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "IT Support",
-   "seniority": "Junior",
-   "language": "es",
-   "published_at": "2026-11-13T15:01:55Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Cybersecurity"
    ]
   },
   {
