@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-04T18:46:16.882495Z",
+ "generated_at": "2026-12-05T18:39:41.713142Z",
  "active_window_days": 7,
  "totals": {
-  "active_jobs": 106,
-  "new_last_7_days": 31,
-  "pct_english": 85.8,
+  "active_jobs": 108,
+  "new_last_7_days": 17,
+  "pct_english": 86.1,
   "pct_remote": 100.0,
   "sources": 4,
-  "tracked_all_time": 127
+  "tracked_all_time": 132
  },
  "by_role": [
   {
    "name": "Development",
-   "count": 22
+   "count": 23
   },
   {
    "name": "QA",
-   "count": 5
+   "count": 6
   },
   {
    "name": "Data",
@@ -24,7 +24,7 @@
   },
   {
    "name": "IT Support",
-   "count": 15
+   "count": 16
   },
   {
    "name": "AI/Annotation",
@@ -32,7 +32,7 @@
   },
   {
    "name": "Admin/VA",
-   "count": 23
+   "count": 22
   },
   {
    "name": "Other",
@@ -42,7 +42,7 @@
  "by_language": [
   {
    "name": "en",
-   "count": 91
+   "count": 93
   },
   {
    "name": "es",
@@ -52,7 +52,7 @@
  "by_location_scope": [
   {
    "name": "Argentina",
-   "count": 63
+   "count": 66
   },
   {
    "name": "Worldwide",
@@ -60,13 +60,13 @@
   },
   {
    "name": "LATAM",
-   "count": 2
+   "count": 1
   }
  ],
  "by_seniority": [
   {
    "name": "Entry level",
-   "count": 103
+   "count": 105
   },
   {
    "name": "Junior",
@@ -76,12 +76,12 @@
  "by_source": [
   {
    "name": "Himalayas",
-   "count": 96,
+   "count": 99,
    "url": "https://himalayas.app"
   },
   {
    "name": "Jobicy",
-   "count": 6,
+   "count": 5,
    "url": "https://jobicy.com"
   },
   {
@@ -142,42 +142,41 @@
   },
   {
    "week": "2026-11-30",
-   "count": 12
+   "count": 17
   }
  ],
  "last_run": {
-  "started_at": "2026-12-04T18:44:46.398044Z",
-  "finished_at": "2026-12-04T18:46:16.835929Z",
+  "started_at": "2026-12-05T18:38:11.460171Z",
+  "finished_at": "2026-12-05T18:39:41.661988Z",
   "status": "success",
-  "fetched": 847,
-  "kept": 74,
-  "inserted": 3,
-  "updated": 71,
+  "fetched": 838,
+  "kept": 79,
+  "inserted": 5,
+  "updated": 74,
   "rejected": {
-   "duplicate": 46,
-   "location": 28,
-   "seniority": 630,
-   "not_tech": 69
+   "duplicate": 39,
+   "location": 29,
+   "seniority": 625,
+   "not_tech": 66
   },
   "source_stats": {
    "Get on Board": {
-    "fetched": 176,
+    "fetched": 175,
     "kept": 3
    },
    "Himalayas": {
-    "fetched": 431,
-    "kept": 69
+    "fetched": 428,
+    "kept": 75
    },
    "Remotive": {
-    "fetched": 16,
+    "fetched": 15,
     "kept": 1
    },
    "RemoteOK": {
-    "fetched": 100
+    "fetched": 99
    },
    "Jobicy": {
-    "fetched": 124,
-    "kept": 1
+    "fetched": 121
    }
   },
   "errors": []

@@ -1,7 +1,111 @@
 {
- "generated_at": "2026-12-04T18:46:16.882495Z",
- "count": 106,
+ "generated_at": "2026-12-05T18:39:41.713142Z",
+ "count": 108,
  "jobs": [
+  {
+   "id": "623560760571b0c1",
+   "title": "Junior Full stack enineer",
+   "company": "TalentTekPro",
+   "url": "https://himalayas.app/companies/talenttekpro/jobs/junior-full-stack-enineer?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +79 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Development",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-05T17:11:18Z",
+   "first_seen_at": "2026-12-05T18:38:11.460171Z",
+   "skills": [
+    "CI/CD",
+    "Git",
+    "JavaScript",
+    "Next.js",
+    "Node.js",
+    "React",
+    "Test Automation",
+    "TypeScript"
+   ]
+  },
+  {
+   "id": "2a412bd1d8183894",
+   "title": "Desarrollador RPA Jr (Robotic Process Automation)",
+   "company": "Enta Consulting",
+   "url": "https://himalayas.app/companies/enta-consulting/jobs/desarrollador-rpa-jr-robotic-process-automation?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Development",
+   "seniority": "Entry level",
+   "language": "es",
+   "published_at": "2026-12-05T14:16:36Z",
+   "first_seen_at": "2026-12-05T18:38:11.460171Z",
+   "skills": []
+  },
+  {
+   "id": "635436af2d0fd93c",
+   "title": "Remote Meteorology Software QA",
+   "company": "Scopic",
+   "url": "https://himalayas.app/companies/scopic/jobs/remote-meteorology-software-qa?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "QA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-05T01:27:31Z",
+   "first_seen_at": "2026-12-05T18:38:11.460171Z",
+   "skills": [
+    "Manual Testing"
+   ]
+  },
+  {
+   "id": "267c7065c21c3e77",
+   "title": "Non-Voice German-Speaking Customer Support Agent (German Fluency Required)",
+   "company": "TalentPop",
+   "url": "https://himalayas.app/companies/talentpop-com/jobs/non-voice-german-speaking-customer-support-agent-german-fluency-required?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +14 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-05T00:37:25Z",
+   "first_seen_at": "2026-12-05T18:38:11.460171Z",
+   "skills": [
+    "Help Desk Tools"
+   ]
+  },
+  {
+   "id": "2c3d13ad26c80b27",
+   "title": "MSP Technical Support Specialist",
+   "company": "Hire Hangar",
+   "url": "https://himalayas.app/companies/hire-hangar/jobs/msp-technical-support-specialist-3009611758?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +15 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "IT Support",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-04T23:44:14Z",
+   "first_seen_at": "2026-12-05T18:38:11.460171Z",
+   "skills": [
+    "Active Directory",
+    "Azure",
+    "Microsoft 365",
+    "Networking",
+    "Windows"
+   ]
+  },
   {
    "id": "cd1df5f800876cd2",
    "title": "Junior Software Engineer (Argentina)",
@@ -895,27 +999,6 @@
    ]
   },
   {
-   "id": "e82882785e8ab3aa",
-   "title": "Software Engineer - Python - Cloud - graduate level",
-   "company": "Canonical",
-   "url": "https://jobicy.com/jobs/164019-software-engineer-python-cloud-graduate-level",
-   "source": "Jobicy",
-   "source_url": "https://jobicy.com",
-   "location": "LATAM, Canada, USA",
-   "location_scope": "LATAM",
-   "remote": true,
-   "role_type": "Development",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-23T18:31:30Z",
-   "first_seen_at": "2026-11-23T21:54:21.970404Z",
-   "skills": [
-    "CI/CD",
-    "Linux",
-    "Python"
-   ]
-  },
-  {
    "id": "593edcf0e3921f35",
    "title": "Junior Full Stack Engineer (LATAM)",
    "company": "LoanBud",
@@ -995,25 +1078,6 @@
     "Python",
     "SQL",
     "dbt"
-   ]
-  },
-  {
-   "id": "639b934a66853b43",
-   "title": "Agente de Atención al Cliente - Italiano",
-   "company": "We are Tims",
-   "url": "https://himalayas.app/companies/we-are-tims/jobs/agente-de-atencion-al-cliente-italiano?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +44 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "es",
-   "published_at": "2026-11-21T18:08:44Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Excel"
    ]
   },
   {
@@ -1417,23 +1481,6 @@
    "skills": []
   },
   {
-   "id": "79e4c9f1757171c8",
-   "title": "Medical Virtual Assistant",
-   "company": "My VA Support, Inc.",
-   "url": "https://himalayas.app/companies/my-va-support-inc/jobs/medical-virtual-assistant?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +44 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:10:11Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": []
-  },
-  {
    "id": "cf036829bdda224a",
    "title": "Player Support (Confidential- LATAM)",
    "company": "Pole To Win International",
@@ -1451,6 +1498,23 @@
    "skills": [
     "Windows"
    ]
+  },
+  {
+   "id": "79e4c9f1757171c8",
+   "title": "Medical Virtual Assistant",
+   "company": "My VA Support, Inc.",
+   "url": "https://himalayas.app/companies/my-va-support-inc/jobs/medical-virtual-assistant?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +44 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-19T17:10:11Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": []
   },
   {
    "id": "ea8acfcdcb714a41",
@@ -1978,23 +2042,6 @@
     "Excel",
     "LLMs"
    ]
-  },
-  {
-   "id": "7fad7bae2eef3491",
-   "title": "Customer Support Specialist | German and English",
-   "company": "Everhelp",
-   "url": "https://himalayas.app/companies/everhelp/jobs/customer-support-specialist-german-and-english-2909298726?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-03T09:22:49Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": []
   },
   {
    "id": "e89382852feb0324",
