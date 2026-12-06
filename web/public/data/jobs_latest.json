@@ -1,7 +1,41 @@
 {
- "generated_at": "2026-12-05T18:39:41.713142Z",
- "count": 108,
+ "generated_at": "2026-12-06T18:34:40.472296Z",
+ "count": 102,
  "jobs": [
+  {
+   "id": "4d0fa3a9591833c3",
+   "title": "Jr. Operations Assistant",
+   "company": "Valatam",
+   "url": "https://himalayas.app/companies/valatam/jobs/jr-operations-assistant-7792346395?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, Colombia, Ecuador, Honduras, Nicaragua, Venezuela",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-06T11:27:55Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": []
+  },
+  {
+   "id": "6489fd2f610e7cc6",
+   "title": "(English C1) Customer Support Consultant (LATAM, remote)",
+   "company": "SupportYourApp",
+   "url": "https://himalayas.app/companies/supportyourapp/jobs/english-c1-customer-support-consultant-latam-remote?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +44 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-06T11:27:21Z",
+   "first_seen_at": "2026-11-28T17:57:05.321143Z",
+   "skills": []
+  },
   {
    "id": "623560760571b0c1",
    "title": "Junior Full stack enineer",
@@ -44,6 +78,29 @@
    "published_at": "2026-12-05T14:16:36Z",
    "first_seen_at": "2026-12-05T18:38:11.460171Z",
    "skills": []
+  },
+  {
+   "id": "53bc3c6c7592d147",
+   "title": "LATAM - Jr Solutions Developer",
+   "company": "Ruvixx",
+   "url": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621",
+   "source": "RemoteOK",
+   "source_url": "https://remoteok.com",
+   "location": "Latin America",
+   "location_scope": "LATAM",
+   "remote": true,
+   "role_type": "Development",
+   "seniority": "Junior",
+   "language": "en",
+   "published_at": "2026-12-05T13:00:04Z",
+   "first_seen_at": "2026-12-06T18:33:09.515342Z",
+   "skills": [
+    "Git",
+    "GitHub",
+    "JavaScript",
+    "Jira",
+    "Python"
+   ]
   },
   {
    "id": "635436af2d0fd93c",
@@ -398,63 +455,6 @@
    ]
   },
   {
-   "id": "5ccdffd7227a6880",
-   "title": "Portuguese Language Data Contributor (Multimodal) – Freelance AI Trainer Project",
-   "company": "Invisible Technologies",
-   "url": "https://himalayas.app/companies/inv/jobs/portuguese-language-data-contributor-multimodal-freelance-ai-trainer-project?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "AI/Annotation",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-28T00:40:51Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Data Annotation",
-    "Prompt Engineering"
-   ]
-  },
-  {
-   "id": "3c4b2e5398f7d3d3",
-   "title": "Korean Language Data Contributor (Multimodal) – Freelance AI Trainer Project",
-   "company": "Invisible Technologies",
-   "url": "https://himalayas.app/companies/inv/jobs/korean-language-data-contributor-multimodal-freelance-ai-trainer-project?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "AI/Annotation",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-28T00:40:51Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Data Annotation",
-    "Prompt Engineering"
-   ]
-  },
-  {
-   "id": "9ffdc834d75f0ce1",
-   "title": "Portuguese Audio Evaluations Specialist - Freelance AI Trainer Project",
-   "company": "Invisible Technologies",
-   "url": "https://himalayas.app/companies/inv/jobs/portuguese-audio-evaluations-specialist-freelance-ai-trainer-project-1624705927?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "AI/Annotation",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-28T00:37:32Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": []
-  },
-  {
    "id": "1f35e5f4a6228591",
    "title": "Language Data Quality Reviewer for Finnish - Transcriptionist (Freelance)",
    "company": "Volga Partners",
@@ -559,25 +559,6 @@
    ]
   },
   {
-   "id": "31efc755aab29996",
-   "title": "Korean–Chinese Bilingual Specialist – AI Trainer",
-   "company": "Invisible Technologies",
-   "url": "https://himalayas.app/companies/inv/jobs/korean-chinese-bilingual-specialist-ai-trainer?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "AI/Annotation",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-28T00:29:19Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Data Annotation"
-   ]
-  },
-  {
    "id": "a767c4b8ebfce992",
    "title": "Language Alignment & Resource Partner (Amharic) - Freelance AI Trainer Project",
    "company": "Invisible Technologies",
@@ -611,25 +592,6 @@
    "language": "en",
    "published_at": "2026-11-28T00:29:02Z",
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Data Annotation"
-   ]
-  },
-  {
-   "id": "b7c0f1de9d195c16",
-   "title": "Language Alignment & Resource Partner (Brazilian Portuguese) - Freelance AI Trai",
-   "company": "Invisible Technologies",
-   "url": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-brazilian-portuguese-freelance-ai-trai?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "AI/Annotation",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-28T00:29:01Z",
-   "first_seen_at": "2026-11-19T17:00:34.033337Z",
    "skills": [
     "Data Annotation"
    ]
@@ -673,25 +635,6 @@
    ]
   },
   {
-   "id": "36f2072f45f830d9",
-   "title": "Language Alignment & Resource Partner (Czech) - Freelance AI Trainer Project",
-   "company": "Invisible Technologies",
-   "url": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-czech-freelance-ai-trainer-project?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "AI/Annotation",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-28T00:29:00Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Data Annotation"
-   ]
-  },
-  {
    "id": "3a49047083ac8fd4",
    "title": "Junior Administrative Assistant - LATAM",
    "company": "Valatam",
@@ -728,23 +671,6 @@
     "Python",
     "Statistics"
    ]
-  },
-  {
-   "id": "6489fd2f610e7cc6",
-   "title": "(English C1) Customer Support Consultant (LATAM, remote)",
-   "company": "SupportYourApp",
-   "url": "https://himalayas.app/companies/supportyourapp/jobs/english-c1-customer-support-consultant-latam-remote?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +44 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-27T21:27:12Z",
-   "first_seen_at": "2026-11-28T17:57:05.321143Z",
-   "skills": []
   },
   {
    "id": "8b889bd9e6109cdc",
@@ -905,33 +831,6 @@
     "Kubernetes",
     "Linux",
     "Python"
-   ]
-  },
-  {
-   "id": "c32b67849da61263",
-   "title": "Web Frontend Engineer - JS, CSS, React, Flutter",
-   "company": "Canonical",
-   "url": "https://jobicy.com/jobs/149527-web-frontend-engineer-js-css-react-flutter",
-   "source": "Jobicy",
-   "source_url": "https://jobicy.com",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Development",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-25T03:05:10Z",
-   "first_seen_at": "2026-11-25T19:46:51.249199Z",
-   "skills": [
-    "CSS",
-    "Docker",
-    "Flutter",
-    "JavaScript",
-    "Kubernetes",
-    "Linux",
-    "REST APIs",
-    "React",
-    "TypeScript"
    ]
   },
   {
@@ -1319,26 +1218,6 @@
    "skills": []
   },
   {
-   "id": "33358b9cbb202b6b",
-   "title": "Graduate Customer Success Manager",
-   "company": "Canonical",
-   "url": "https://himalayas.app/companies/canonical/jobs/graduate-customer-success-manager?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T18:06:27Z",
-   "first_seen_at": "2026-11-19T18:52:37.521405Z",
-   "skills": [
-    "Kubernetes",
-    "Linux"
-   ]
-  },
-  {
    "id": "80af3ad23ed72485",
    "title": "Junior Project Manager",
    "company": "Canonical",
@@ -1539,6 +1418,23 @@
    ]
   },
   {
+   "id": "cc5f4ab33167afd9",
+   "title": "Remote Client Support Representative",
+   "company": "Sweetcarolinatravels",
+   "url": "https://himalayas.app/companies/sweetcarolinatravels/jobs/remote-client-support-representative?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +37 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "IT Support",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-19T17:03:23Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": []
+  },
+  {
    "id": "87c5139caa836620",
    "title": "Internship",
    "company": "Acklen Avenue",
@@ -1556,23 +1452,6 @@
    "skills": [
     "Agile/Scrum"
    ]
-  },
-  {
-   "id": "cc5f4ab33167afd9",
-   "title": "Remote Client Support Representative",
-   "company": "Sweetcarolinatravels",
-   "url": "https://himalayas.app/companies/sweetcarolinatravels/jobs/remote-client-support-representative?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +37 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "IT Support",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:03:23Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": []
   },
   {
    "id": "f1d706a0838c3d5a",
