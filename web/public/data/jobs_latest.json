@@ -1,7 +1,88 @@
 {
- "generated_at": "2026-12-06T18:34:40.472296Z",
- "count": 102,
+ "generated_at": "2026-12-07T23:38:37.488488Z",
+ "count": 94,
  "jobs": [
+  {
+   "id": "971041440e058fbf",
+   "title": "QA Analyst Jr.",
+   "company": "Flux IT",
+   "url": "https://himalayas.app/companies/flux-it/jobs/qa-analyst-jr?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "QA",
+   "seniority": "Entry level",
+   "language": "es",
+   "published_at": "2026-12-07T16:52:40Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Jira",
+    "Manual Testing",
+    "SQL"
+   ]
+  },
+  {
+   "id": "1afcc4b0916811dd",
+   "title": "Junior Full-Stack Developer",
+   "company": "Appetiser Apps",
+   "url": "https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "Development",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-07T16:51:55Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    ".NET",
+    "AWS",
+    "Agile/Scrum",
+    "Angular",
+    "Azure",
+    "CSS",
+    "GCP",
+    "Git",
+    "HTML",
+    "Java",
+    "JavaScript",
+    "Laravel",
+    "Node.js",
+    "PHP",
+    "Postman",
+    "REST APIs",
+    "React",
+    "SQL",
+    "TypeScript",
+    "Vue",
+    "iOS"
+   ]
+  },
+  {
+   "id": "25b50ed1d2a4f2b1",
+   "title": "Business Data Support Analyst",
+   "company": "World Business Lenders",
+   "url": "https://himalayas.app/companies/world-business-lenders/jobs/business-data-support-analyst?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, Brazil, Costa Rica, El Salvador, Guatemala, Nicaragua",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Data",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-07T16:49:42Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Excel",
+    "Python",
+    "SQL"
+   ]
+  },
   {
    "id": "4d0fa3a9591833c3",
    "title": "Jr. Operations Assistant",
@@ -436,25 +517,6 @@
    ]
   },
   {
-   "id": "befc1d020c4b1128",
-   "title": "Language Alignment & Resource Partner (Azerbaijani) - Freelance AI Trainer Proje",
-   "company": "Invisible Technologies",
-   "url": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-azerbaijani-freelance-ai-trainer-proje?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "AI/Annotation",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-28T00:41:07Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Data Annotation"
-   ]
-  },
-  {
    "id": "1f35e5f4a6228591",
    "title": "Language Data Quality Reviewer for Finnish - Transcriptionist (Freelance)",
    "company": "Volga Partners",
@@ -472,66 +534,6 @@
    "skills": [
     "Data Annotation",
     "Machine Learning"
-   ]
-  },
-  {
-   "id": "1afcc4b0916811dd",
-   "title": "Junior Full-Stack Developer",
-   "company": "Appetiser Apps",
-   "url": "https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Development",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-28T00:35:30Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    ".NET",
-    "AWS",
-    "Agile/Scrum",
-    "Angular",
-    "Azure",
-    "CSS",
-    "GCP",
-    "Git",
-    "HTML",
-    "Java",
-    "JavaScript",
-    "Laravel",
-    "Node.js",
-    "PHP",
-    "Postman",
-    "REST APIs",
-    "React",
-    "SQL",
-    "TypeScript",
-    "Vue",
-    "iOS"
-   ]
-  },
-  {
-   "id": "482972440016553a",
-   "title": "Product Management Intern",
-   "company": "Sezzle",
-   "url": "https://himalayas.app/companies/sezzle/jobs/product-management-intern-936440480?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Other",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-28T00:34:54Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Agile/Scrum",
-    "LLMs",
-    "SQL"
    ]
   },
   {
@@ -559,67 +561,10 @@
    ]
   },
   {
-   "id": "a767c4b8ebfce992",
-   "title": "Language Alignment & Resource Partner (Amharic) - Freelance AI Trainer Project",
-   "company": "Invisible Technologies",
-   "url": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-amharic-freelance-ai-trainer-project?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "AI/Annotation",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-28T00:29:02Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Data Annotation"
-   ]
-  },
-  {
-   "id": "779b7a6798be2a69",
-   "title": "Language Alignment & Resource Partner (Gujarati) - Freelance AI Trainer Project",
-   "company": "Invisible Technologies",
-   "url": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-gujarati-freelance-ai-trainer-project?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "AI/Annotation",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-28T00:29:02Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Data Annotation"
-   ]
-  },
-  {
    "id": "d50372c143e2b508",
    "title": "Language Alignment & Resource Partner (Lithuanian) - Freelance AI Trainer Projec",
    "company": "Invisible Technologies",
    "url": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-lithuanian-freelance-ai-trainer-projec?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "AI/Annotation",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-28T00:29:01Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Data Annotation"
-   ]
-  },
-  {
-   "id": "9cbf9103a87f5e50",
-   "title": "Language Alignment & Resource Partner (Catalan) - Freelance AI Trainer Project",
-   "company": "Invisible Technologies",
-   "url": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-catalan-freelance-ai-trainer-project?utm_source=api",
    "source": "Himalayas",
    "source_url": "https://himalayas.app",
    "location": "Worldwide",
@@ -771,25 +716,6 @@
    "skills": []
   },
   {
-   "id": "0f8c8d399ed781d8",
-   "title": "Junior SEO Specialist",
-   "company": "Axipro",
-   "url": "https://himalayas.app/companies/axipro/jobs/junior-seo-specialist?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Other",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-26T00:24:31Z",
-   "first_seen_at": "2026-11-26T19:25:19.056027Z",
-   "skills": [
-    "Cybersecurity"
-   ]
-  },
-  {
    "id": "dcfc91cb8a925df2",
    "title": "Business Analyst Jr.",
    "company": "Flux IT",
@@ -807,30 +733,6 @@
    "skills": [
     "Agile/Scrum",
     "SQL"
-   ]
-  },
-  {
-   "id": "aafaf1ee4e67878e",
-   "title": "Cloud Field Engineer",
-   "company": "Canonical",
-   "url": "https://jobicy.com/jobs/149523-cloud-field-engineer",
-   "source": "Jobicy",
-   "source_url": "https://jobicy.com",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Development",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-25T03:15:21Z",
-   "first_seen_at": "2026-11-25T19:46:51.249199Z",
-   "skills": [
-    "AWS",
-    "Azure",
-    "GCP",
-    "Kubernetes",
-    "Linux",
-    "Python"
    ]
   },
   {
@@ -1180,27 +1082,6 @@
    ]
   },
   {
-   "id": "971041440e058fbf",
-   "title": "QA Analyst Jr.",
-   "company": "Flux IT",
-   "url": "https://himalayas.app/companies/flux-it/jobs/qa-analyst-jr?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "QA",
-   "seniority": "Entry level",
-   "language": "es",
-   "published_at": "2026-11-19T18:11:10Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Jira",
-    "Manual Testing",
-    "SQL"
-   ]
-  },
-  {
    "id": "1d0d4bb7dfb7c193",
    "title": "Healthcare Virtual Assistant (Mexico)",
    "company": "Wing Assistant",
@@ -1279,27 +1160,6 @@
     "JavaScript",
     "Linux",
     "Ruby"
-   ]
-  },
-  {
-   "id": "25b50ed1d2a4f2b1",
-   "title": "Business Data Support Analyst",
-   "company": "World Business Lenders",
-   "url": "https://himalayas.app/companies/world-business-lenders/jobs/business-data-support-analyst?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, Brazil, Costa Rica, El Salvador, Guatemala, Nicaragua",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Data",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:42:38Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Excel",
-    "Python",
-    "SQL"
    ]
   },
   {
@@ -1418,23 +1278,6 @@
    ]
   },
   {
-   "id": "cc5f4ab33167afd9",
-   "title": "Remote Client Support Representative",
-   "company": "Sweetcarolinatravels",
-   "url": "https://himalayas.app/companies/sweetcarolinatravels/jobs/remote-client-support-representative?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +37 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "IT Support",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:03:23Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": []
-  },
-  {
    "id": "87c5139caa836620",
    "title": "Internship",
    "company": "Acklen Avenue",
@@ -1452,6 +1295,23 @@
    "skills": [
     "Agile/Scrum"
    ]
+  },
+  {
+   "id": "cc5f4ab33167afd9",
+   "title": "Remote Client Support Representative",
+   "company": "Sweetcarolinatravels",
+   "url": "https://himalayas.app/companies/sweetcarolinatravels/jobs/remote-client-support-representative?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +37 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "IT Support",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-19T17:03:23Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": []
   },
   {
    "id": "f1d706a0838c3d5a",
@@ -1941,25 +1801,6 @@
     "Data Annotation",
     "Excel",
     "Google Sheets"
-   ]
-  },
-  {
-   "id": "5222f5880333d614",
-   "title": "Join the G2i Talent Pool",
-   "company": "G2i",
-   "url": "https://himalayas.app/companies/g2i/jobs/join-the-g2i-talent-pool-5575523671?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Other",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-01T02:13:58Z",
-   "first_seen_at": "2026-11-25T19:46:51.249199Z",
-   "skills": [
-    "Machine Learning"
    ]
   },
   {
