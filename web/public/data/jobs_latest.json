@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-07T23:38:37.488488Z",
- "count": 94,
+ "generated_at": "2026-12-08T21:48:10.494377Z",
+ "count": 95,
  "jobs": [
+  {
+   "id": "b9d547d7934d3ad4",
+   "title": "Junior IT Cost and Billing Analyst / LATAM",
+   "company": "VELAIO",
+   "url": "https://himalayas.app/companies/velaio/jobs/junior-it-cost-and-billing-analyst-latam?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +44 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Other",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-08T01:44:02Z",
+   "first_seen_at": "2026-12-08T21:46:36.040495Z",
+   "skills": [
+    "Excel",
+    "Power BI"
+   ]
+  },
   {
    "id": "971041440e058fbf",
    "title": "QA Analyst Jr.",

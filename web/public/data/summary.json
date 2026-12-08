@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-07T23:38:37.488488Z",
+ "generated_at": "2026-12-08T21:48:10.494377Z",
  "active_window_days": 7,
  "totals": {
-  "active_jobs": 94,
-  "new_last_7_days": 20,
-  "pct_english": 84.0,
+  "active_jobs": 95,
+  "new_last_7_days": 18,
+  "pct_english": 84.2,
   "pct_remote": 100.0,
   "sources": 5,
-  "tracked_all_time": 133
+  "tracked_all_time": 134
  },
  "by_role": [
   {
@@ -36,13 +36,13 @@
   },
   {
    "name": "Other",
-   "count": 10
+   "count": 11
   }
  ],
  "by_language": [
   {
    "name": "en",
-   "count": 79
+   "count": 80
   },
   {
    "name": "es",
@@ -52,7 +52,7 @@
  "by_location_scope": [
   {
    "name": "Argentina",
-   "count": 66
+   "count": 67
   },
   {
    "name": "Worldwide",
@@ -66,7 +66,7 @@
  "by_seniority": [
   {
    "name": "Entry level",
-   "count": 90
+   "count": 91
   },
   {
    "name": "Junior",
@@ -76,7 +76,7 @@
  "by_source": [
   {
    "name": "Himalayas",
-   "count": 86,
+   "count": 87,
    "url": "https://himalayas.app"
   },
   {
@@ -147,21 +147,21 @@
   },
   {
    "week": "2026-12-07",
-   "count": 3
+   "count": 4
   }
  ],
  "last_run": {
-  "started_at": "2026-12-07T23:37:06.589247Z",
-  "finished_at": "2026-12-07T23:38:37.405617Z",
+  "started_at": "2026-12-08T21:46:36.040495Z",
+  "finished_at": "2026-12-08T21:48:10.373821Z",
   "status": "success",
-  "fetched": 856,
-  "kept": 78,
-  "inserted": 0,
+  "fetched": 853,
+  "kept": 79,
+  "inserted": 1,
   "updated": 78,
   "rejected": {
-   "duplicate": 34,
-   "location": 32,
-   "seniority": 646,
+   "duplicate": 37,
+   "location": 33,
+   "seniority": 638,
    "not_tech": 66
   },
   "source_stats": {
@@ -170,19 +170,19 @@
     "kept": 3
    },
    "Himalayas": {
-    "fetched": 424,
-    "kept": 73
+    "fetched": 423,
+    "kept": 74
    },
    "Remotive": {
-    "fetched": 14,
+    "fetched": 15,
     "kept": 1
    },
    "RemoteOK": {
-    "fetched": 99,
+    "fetched": 100,
     "kept": 1
    },
    "Jobicy": {
-    "fetched": 143
+    "fetched": 139
    }
   },
   "errors": []
