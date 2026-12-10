@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-08T21:48:10.494377Z",
+ "generated_at": "2026-12-10T00:38:13.595146Z",
  "active_window_days": 7,
  "totals": {
-  "active_jobs": 95,
+  "active_jobs": 92,
   "new_last_7_days": 18,
-  "pct_english": 84.2,
+  "pct_english": 83.7,
   "pct_remote": 100.0,
   "sources": 5,
-  "tracked_all_time": 134
+  "tracked_all_time": 135
  },
  "by_role": [
   {
    "name": "Development",
-   "count": 22
+   "count": 20
   },
   {
    "name": "QA",
@@ -24,7 +24,7 @@
   },
   {
    "name": "IT Support",
-   "count": 16
+   "count": 17
   },
   {
    "name": "AI/Annotation",
@@ -32,7 +32,7 @@
   },
   {
    "name": "Admin/VA",
-   "count": 22
+   "count": 20
   },
   {
    "name": "Other",
@@ -42,7 +42,7 @@
  "by_language": [
   {
    "name": "en",
-   "count": 80
+   "count": 77
   },
   {
    "name": "es",
@@ -52,11 +52,11 @@
  "by_location_scope": [
   {
    "name": "Argentina",
-   "count": 67
+   "count": 65
   },
   {
    "name": "Worldwide",
-   "count": 26
+   "count": 25
   },
   {
    "name": "LATAM",
@@ -66,7 +66,7 @@
  "by_seniority": [
   {
    "name": "Entry level",
-   "count": 91
+   "count": 88
   },
   {
    "name": "Junior",
@@ -76,18 +76,18 @@
  "by_source": [
   {
    "name": "Himalayas",
-   "count": 87,
+   "count": 85,
    "url": "https://himalayas.app"
-  },
-  {
-   "name": "Jobicy",
-   "count": 3,
-   "url": "https://jobicy.com"
   },
   {
    "name": "Get on Board",
    "count": 3,
    "url": "https://www.getonbrd.com"
+  },
+  {
+   "name": "Jobicy",
+   "count": 2,
+   "url": "https://jobicy.com"
   },
   {
    "name": "RemoteOK",
@@ -111,7 +111,7 @@
   },
   {
    "week": "2026-10-05",
-   "count": 3
+   "count": 1
   },
   {
    "week": "2026-10-12",
@@ -143,46 +143,45 @@
   },
   {
    "week": "2026-11-30",
-   "count": 20
+   "count": 19
   },
   {
    "week": "2026-12-07",
-   "count": 4
+   "count": 8
   }
  ],
  "last_run": {
-  "started_at": "2026-12-08T21:46:36.040495Z",
-  "finished_at": "2026-12-08T21:48:10.373821Z",
+  "started_at": "2026-12-10T00:36:43.174074Z",
+  "finished_at": "2026-12-10T00:38:13.472051Z",
   "status": "success",
-  "fetched": 853,
-  "kept": 79,
+  "fetched": 857,
+  "kept": 76,
   "inserted": 1,
-  "updated": 78,
+  "updated": 75,
   "rejected": {
-   "duplicate": 37,
-   "location": 33,
-   "seniority": 638,
-   "not_tech": 66
+   "duplicate": 35,
+   "location": 34,
+   "seniority": 648,
+   "not_tech": 64
   },
   "source_stats": {
    "Get on Board": {
-    "fetched": 176,
+    "fetched": 174,
     "kept": 3
    },
    "Himalayas": {
-    "fetched": 423,
-    "kept": 74
+    "fetched": 420,
+    "kept": 72
    },
    "Remotive": {
-    "fetched": 15,
+    "fetched": 13,
     "kept": 1
    },
    "RemoteOK": {
-    "fetched": 100,
-    "kept": 1
+    "fetched": 100
    },
    "Jobicy": {
-    "fetched": 139
+    "fetched": 150
    }
   },
   "errors": []

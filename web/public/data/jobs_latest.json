@@ -1,7 +1,87 @@
 {
- "generated_at": "2026-12-08T21:48:10.494377Z",
- "count": 95,
+ "generated_at": "2026-12-10T00:38:13.595146Z",
+ "count": 92,
  "jobs": [
+  {
+   "id": "1119582b461ee787",
+   "title": "Support Engineer",
+   "company": "Description Ciklum",
+   "url": "https://himalayas.app/companies/description-ciklum/jobs/support-engineer-3810924257?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "IT Support",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-09T21:00:39Z",
+   "first_seen_at": "2026-12-10T00:36:43.174074Z",
+   "skills": [
+    "CSS",
+    "HTML",
+    "JavaScript",
+    "SQL"
+   ]
+  },
+  {
+   "id": "b9089d4bacfc8323",
+   "title": "SysAdmin Jr - Monitoring",
+   "company": "CTL Information Technology",
+   "url": "https://himalayas.app/companies/ctl-information-technology/jobs/sysadmin-jr-monitoring?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "IT Support",
+   "seniority": "Entry level",
+   "language": "es",
+   "published_at": "2026-12-09T16:53:08Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Bash",
+    "Cybersecurity",
+    "Jira",
+    "Python"
+   ]
+  },
+  {
+   "id": "3deef1b5bc63177d",
+   "title": "Analista de Ciberseguridad Jr",
+   "company": "CTL Information Technology",
+   "url": "https://himalayas.app/companies/ctl-information-technology/jobs/analista-de-ciberseguridad-jr?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "IT Support",
+   "seniority": "Entry level",
+   "language": "es",
+   "published_at": "2026-12-09T16:53:06Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Cybersecurity"
+   ]
+  },
+  {
+   "id": "4d0fa3a9591833c3",
+   "title": "Jr. Operations Assistant",
+   "company": "Valatam",
+   "url": "https://himalayas.app/companies/valatam/jobs/jr-operations-assistant-7792346395?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, Colombia, Ecuador, Honduras, Nicaragua, Venezuela",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-09T15:29:53Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": []
+  },
   {
    "id": "b9d547d7934d3ad4",
    "title": "Junior IT Cost and Billing Analyst / LATAM",
@@ -102,23 +182,6 @@
     "Python",
     "SQL"
    ]
-  },
-  {
-   "id": "4d0fa3a9591833c3",
-   "title": "Jr. Operations Assistant",
-   "company": "Valatam",
-   "url": "https://himalayas.app/companies/valatam/jobs/jr-operations-assistant-7792346395?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, Colombia, Ecuador, Honduras, Nicaragua, Venezuela",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-12-06T11:27:55Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": []
   },
   {
    "id": "6489fd2f610e7cc6",
@@ -696,29 +759,6 @@
    "skills": []
   },
   {
-   "id": "bbeca6dbdff8c88e",
-   "title": "Junior Linux Kernel Engineer - Ubuntu",
-   "company": "Canonical",
-   "url": "https://jobicy.com/jobs/149520-junior-linux-kernel-engineer-ubuntu",
-   "source": "Jobicy",
-   "source_url": "https://jobicy.com",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Development",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-26T04:20:39Z",
-   "first_seen_at": "2026-11-26T19:25:19.056027Z",
-   "skills": [
-    "Bash",
-    "Git",
-    "Linux",
-    "Python",
-    "Rust"
-   ]
-  },
-  {
    "id": "33e195442d0f8aa7",
    "title": "Customer Support Representative (Italian Desk)",
    "company": "Everhelp",
@@ -817,37 +857,6 @@
    "first_seen_at": "2026-11-20T18:20:43.832903Z",
    "skills": [
     "Data Annotation"
-   ]
-  },
-  {
-   "id": "593edcf0e3921f35",
-   "title": "Junior Full Stack Engineer (LATAM)",
-   "company": "LoanBud",
-   "url": "https://himalayas.app/companies/loanbud/jobs/junior-full-stack-engineer-latam?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, Costa Rica, Honduras, Uruguay",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Development",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-22T21:54:29Z",
-   "first_seen_at": "2026-11-23T21:54:21.970404Z",
-   "skills": [
-    "AWS",
-    "CI/CD",
-    "Docker",
-    "Git",
-    "GitHub",
-    "Java",
-    "JavaScript",
-    "PostgreSQL",
-    "REST APIs",
-    "SQL",
-    "Spring Boot",
-    "Test Automation",
-    "TypeScript"
    ]
   },
   {
@@ -1020,40 +1029,6 @@
    "language": "en",
    "published_at": "2026-11-20T11:20:39Z",
    "first_seen_at": "2026-11-20T18:20:43.832903Z",
-   "skills": []
-  },
-  {
-   "id": "bd781a3f112236e2",
-   "title": "Healthcare Virtual Assistant - Mexico (affiliate job post)",
-   "company": "Wing Assistant",
-   "url": "https://himalayas.app/companies/wing-assistant/jobs/healthcare-virtual-assistant-mexico-affiliate-job-post?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +44 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T18:21:11Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": []
-  },
-  {
-   "id": "ab0d869f78cae4b4",
-   "title": "Work at Home Data Entry Clerk (Part Time)",
-   "company": "TowardJobs",
-   "url": "https://himalayas.app/companies/towardjobs/jobs/work-at-home-data-entry-clerk-part-time-736722187?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T18:21:01Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
    "skills": []
   },
   {
@@ -1896,47 +1871,6 @@
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
    "skills": [
     "Help Desk Tools"
-   ]
-  },
-  {
-   "id": "3deef1b5bc63177d",
-   "title": "Analista de Ciberseguridad Jr",
-   "company": "CTL Information Technology",
-   "url": "https://himalayas.app/companies/ctl-information-technology/jobs/analista-de-ciberseguridad-jr?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "IT Support",
-   "seniority": "Entry level",
-   "language": "es",
-   "published_at": "2026-10-10T10:04:39Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Cybersecurity"
-   ]
-  },
-  {
-   "id": "b9089d4bacfc8323",
-   "title": "SysAdmin Jr - Monitoring",
-   "company": "CTL Information Technology",
-   "url": "https://himalayas.app/companies/ctl-information-technology/jobs/sysadmin-jr-monitoring?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "IT Support",
-   "seniority": "Entry level",
-   "language": "es",
-   "published_at": "2026-10-10T04:50:51Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Bash",
-    "Cybersecurity",
-    "Jira",
-    "Python"
    ]
   },
   {
