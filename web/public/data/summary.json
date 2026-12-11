@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-10T00:38:13.595146Z",
+ "generated_at": "2026-12-11T03:04:09.855288Z",
  "active_window_days": 7,
  "totals": {
-  "active_jobs": 92,
-  "new_last_7_days": 18,
-  "pct_english": 83.7,
+  "active_jobs": 87,
+  "new_last_7_days": 17,
+  "pct_english": 82.8,
   "pct_remote": 100.0,
   "sources": 5,
-  "tracked_all_time": 135
+  "tracked_all_time": 136
  },
  "by_role": [
   {
    "name": "Development",
-   "count": 20
+   "count": 18
   },
   {
    "name": "QA",
@@ -20,11 +20,11 @@
   },
   {
    "name": "Data",
-   "count": 10
+   "count": 9
   },
   {
    "name": "IT Support",
-   "count": 17
+   "count": 15
   },
   {
    "name": "AI/Annotation",
@@ -32,17 +32,17 @@
   },
   {
    "name": "Admin/VA",
-   "count": 20
+   "count": 21
   },
   {
    "name": "Other",
-   "count": 11
+   "count": 10
   }
  ],
  "by_language": [
   {
    "name": "en",
-   "count": 77
+   "count": 72
   },
   {
    "name": "es",
@@ -52,21 +52,21 @@
  "by_location_scope": [
   {
    "name": "Argentina",
-   "count": 65
+   "count": 63
   },
   {
    "name": "Worldwide",
-   "count": 25
+   "count": 23
   },
   {
    "name": "LATAM",
-   "count": 2
+   "count": 1
   }
  ],
  "by_seniority": [
   {
    "name": "Entry level",
-   "count": 88
+   "count": 83
   },
   {
    "name": "Junior",
@@ -76,7 +76,7 @@
  "by_source": [
   {
    "name": "Himalayas",
-   "count": 85,
+   "count": 81,
    "url": "https://himalayas.app"
   },
   {
@@ -85,14 +85,14 @@
    "url": "https://www.getonbrd.com"
   },
   {
-   "name": "Jobicy",
-   "count": 2,
-   "url": "https://jobicy.com"
-  },
-  {
    "name": "RemoteOK",
    "count": 1,
    "url": "https://remoteok.com"
+  },
+  {
+   "name": "Jobicy",
+   "count": 1,
+   "url": "https://jobicy.com"
   },
   {
    "name": "Remotive",
@@ -127,7 +127,7 @@
   },
   {
    "week": "2026-11-02",
-   "count": 4
+   "count": 3
   },
   {
    "week": "2026-11-09",
@@ -135,7 +135,7 @@
   },
   {
    "week": "2026-11-16",
-   "count": 58
+   "count": 59
   },
   {
    "week": "2026-11-23",
@@ -147,43 +147,44 @@
   },
   {
    "week": "2026-12-07",
-   "count": 8
+   "count": 9
   }
  ],
  "last_run": {
-  "started_at": "2026-12-10T00:36:43.174074Z",
-  "finished_at": "2026-12-10T00:38:13.472051Z",
-  "status": "success",
-  "fetched": 857,
-  "kept": 76,
+  "started_at": "2026-12-11T03:02:45.074882Z",
+  "finished_at": "2026-12-11T03:04:09.777372Z",
+  "status": "partial",
+  "fetched": 678,
+  "kept": 72,
   "inserted": 1,
-  "updated": 75,
+  "updated": 71,
   "rejected": {
-   "duplicate": 35,
-   "location": 34,
-   "seniority": 648,
-   "not_tech": 64
+   "duplicate": 28,
+   "not_tech": 62,
+   "seniority": 514,
+   "location": 2
   },
   "source_stats": {
-   "Get on Board": {
-    "fetched": 174,
-    "kept": 3
-   },
    "Himalayas": {
-    "fetched": 420,
-    "kept": 72
+    "fetched": 418,
+    "kept": 71
    },
    "Remotive": {
-    "fetched": 13,
+    "fetched": 14,
     "kept": 1
    },
    "RemoteOK": {
     "fetched": 100
    },
    "Jobicy": {
-    "fetched": 150
+    "fetched": 146
    }
   },
-  "errors": []
+  "errors": [
+   {
+    "source": "Get on Board",
+    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.getonbrd.com/api/v0/search/jobs?query=junior&per_page=100&page=1&expand=%5B%22company%22%5D'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+   }
+  ]
  }
 }

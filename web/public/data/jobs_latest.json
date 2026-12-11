@@ -1,7 +1,26 @@
 {
- "generated_at": "2026-12-10T00:38:13.595146Z",
- "count": 92,
+ "generated_at": "2026-12-11T03:04:09.855288Z",
+ "count": 87,
  "jobs": [
+  {
+   "id": "808312129cc0998d",
+   "title": "Jr. E-Commerce Assistant (Flex-Time) (Remote/Global)",
+   "company": "Motu Novu LLC",
+   "url": "https://himalayas.app/companies/motu-novu-llc/jobs/jr-e-commerce-assistant-flex-time-remote-global?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-10T00:43:48Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Linux"
+   ]
+  },
   {
    "id": "1119582b461ee787",
    "title": "Support Engineer",
@@ -424,25 +443,6 @@
    ]
   },
   {
-   "id": "792a7c1955b22663",
-   "title": "Access Control Analyst - Junior+",
-   "company": "Banco Plata, S.A., Institución de Banca Múltiple",
-   "url": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/access-control-analyst-junior?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Other",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-12-02T06:57:11Z",
-   "first_seen_at": "2026-12-02T07:35:14.236815Z",
-   "skills": [
-    "Cybersecurity"
-   ]
-  },
-  {
    "id": "a6845b7b8c40fcf1",
    "title": "QA & Source Inspection",
    "company": "micro1",
@@ -701,47 +701,6 @@
    ]
   },
   {
-   "id": "8b889bd9e6109cdc",
-   "title": "Database Support Engineer (AMER)",
-   "company": "Supabase",
-   "url": "https://jobicy.com/jobs/154076-database-support-engineer-amer",
-   "source": "Jobicy",
-   "source_url": "https://jobicy.com",
-   "location": "LATAM, Canada, USA",
-   "location_scope": "LATAM",
-   "remote": true,
-   "role_type": "IT Support",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-27T03:31:38Z",
-   "first_seen_at": "2026-11-27T19:21:15.952149Z",
-   "skills": [
-    "AWS",
-    "Linux",
-    "PostgreSQL",
-    "SQL"
-   ]
-  },
-  {
-   "id": "22e369f60eeb3f93",
-   "title": "Trainee Flutter Developer",
-   "company": "NetForemost, Inc",
-   "url": "https://himalayas.app/companies/netforemost-inc/jobs/trainee-flutter-developer?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +44 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Development",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-26T16:55:10Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Flutter"
-   ]
-  },
-  {
    "id": "df7d37420f767cd4",
    "title": "Booking & Client Support Specialist",
    "company": "Alegría Travel Services",
@@ -813,31 +772,6 @@
    "skills": [
     "Excel",
     "SAP"
-   ]
-  },
-  {
-   "id": "fe7f52ac8cf8d776",
-   "title": "Human Data Manager, New Grad",
-   "company": "micro1",
-   "url": "https://himalayas.app/companies/micro1/jobs/human-data-manager-new-grad-6398560180?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Data",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-23T22:20:29Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Data Annotation",
-    "Excel",
-    "Machine Learning",
-    "Power BI",
-    "Python",
-    "SQL",
-    "Tableau"
    ]
   },
   {
@@ -1075,6 +1009,23 @@
     "SQL",
     "Statistics"
    ]
+  },
+  {
+   "id": "4aeadacc874111cb",
+   "title": "Operations Assistant | Executive Support & Special Projects",
+   "company": "Pavago",
+   "url": "https://himalayas.app/companies/pavago/jobs/operations-assistant-executive-support-special-projects-2057184533?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +56 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-19T18:08:15Z",
+   "first_seen_at": "2026-12-11T03:02:45.074882Z",
+   "skills": []
   },
   {
    "id": "1d0d4bb7dfb7c193",
@@ -1549,46 +1500,6 @@
    ]
   },
   {
-   "id": "043c31e4f3353222",
-   "title": "Developer/Programmer (LATAM only)",
-   "company": "My VA Support, Inc.",
-   "url": "https://himalayas.app/companies/my-va-support-inc/jobs/developer-programmer-latam-only?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +44 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Development",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T16:39:52Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "AWS",
-    "CI/CD",
-    "CSS",
-    "Cypress",
-    "Docker",
-    "Git",
-    "GitHub",
-    "GitHub Actions",
-    "JUnit",
-    "Java",
-    "Jest",
-    "Kotlin",
-    "Linux",
-    "PostgreSQL",
-    "Postman",
-    "REST APIs",
-    "React",
-    "React Native",
-    "Spring Boot",
-    "Tailwind CSS",
-    "Test Automation",
-    "TypeScript"
-   ]
-  },
-  {
    "id": "66b8ae508ef4fea8",
    "title": "Product Designer Junior+",
    "company": "Banco Plata, S.A., Institución de Banca Múltiple",
@@ -1738,25 +1649,6 @@
    ]
   },
   {
-   "id": "808312129cc0998d",
-   "title": "Jr. E-Commerce Assistant (Flex-Time) (Remote/Global)",
-   "company": "Motu Novu LLC",
-   "url": "https://himalayas.app/companies/motu-novu-llc/jobs/jr-e-commerce-assistant-flex-time-remote-global?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-04T04:35:07Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Linux"
-   ]
-  },
-  {
    "id": "9db7d31b6aefceb5",
    "title": "Conversational AI QA Specialist",
    "company": "Evolution Collect LLC",
@@ -1871,29 +1763,6 @@
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
    "skills": [
     "Help Desk Tools"
-   ]
-  },
-  {
-   "id": "4bbe91baa043b17c",
-   "title": "MSP Technical Support Specialist",
-   "company": "Hire Hangar",
-   "url": "https://himalayas.app/companies/hire-hangar/jobs/msp-technical-support-specialist?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +12 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "IT Support",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-10-05T03:11:02Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Active Directory",
-    "Azure",
-    "Microsoft 365",
-    "Networking",
-    "Windows"
    ]
   },
   {
