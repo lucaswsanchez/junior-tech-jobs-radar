@@ -1,7 +1,52 @@
 {
- "generated_at": "2026-12-11T03:04:09.855288Z",
- "count": 87,
+ "generated_at": "2026-12-12T03:03:55.337253Z",
+ "count": 88,
  "jobs": [
+  {
+   "id": "b4140a3b97d522b7",
+   "title": "🌍 Junior Machine Learning Engineer, Remote- Contract",
+   "company": "Xperteez Technology",
+   "url": "https://himalayas.app/companies/xperteez-technology/jobs/junior-machine-learning-engineer-remote-contract?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "Data",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-11T19:31:02Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Machine Learning",
+    "Python",
+    "Statistics"
+   ]
+  },
+  {
+   "id": "ecc7d7f6576fd09a",
+   "title": "Junior Project Manager for eCommerce projects",
+   "company": "Scandiweb",
+   "url": "https://himalayas.app/companies/scandiweb/jobs/junior-project-manager-for-ecommerce-projects-3824253510?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Other",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-11T16:41:35Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Agile/Scrum",
+    "JavaScript",
+    "MySQL",
+    "Node.js",
+    "PHP",
+    "React"
+   ]
+  },
   {
    "id": "808312129cc0998d",
    "title": "Jr. E-Commerce Assistant (Flex-Time) (Remote/Global)",
@@ -200,6 +245,25 @@
     "Excel",
     "Python",
     "SQL"
+   ]
+  },
+  {
+   "id": "6f372d14c581c467",
+   "title": "Audiobook Reviewer - AI Trainer",
+   "company": "Mercor",
+   "url": "https://himalayas.app/companies/mercor/jobs/audiobook-reviewer-ai-trainer?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +106 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "AI/Annotation",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-07T16:47:20Z",
+   "first_seen_at": "2026-12-12T03:02:24.361058Z",
+   "skills": [
+    "Data Annotation"
    ]
   },
   {
@@ -496,33 +560,6 @@
    "skills": []
   },
   {
-   "id": "b82b795c3e1defd5",
-   "title": "Web Engineer - JS, TS, Flutter",
-   "company": "Canonical",
-   "url": "https://jobicy.com/jobs/165135-web-engineer-js-ts-flutter",
-   "source": "Jobicy",
-   "source_url": "https://jobicy.com",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Development",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-12-01T08:19:17Z",
-   "first_seen_at": "2026-12-02T07:35:14.236815Z",
-   "skills": [
-    "CSS",
-    "Docker",
-    "Flutter",
-    "JavaScript",
-    "Kubernetes",
-    "Linux",
-    "REST APIs",
-    "React",
-    "TypeScript"
-   ]
-  },
-  {
    "id": "c4fdfbb0f4418647",
    "title": "CPT-11092 Bookkeeping & Administrative Support Virtual Assistant",
    "company": "20four7VA",
@@ -620,30 +657,6 @@
    ]
   },
   {
-   "id": "ecc7d7f6576fd09a",
-   "title": "Junior Project Manager for eCommerce projects",
-   "company": "Scandiweb",
-   "url": "https://himalayas.app/companies/scandiweb/jobs/junior-project-manager-for-ecommerce-projects-3824253510?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Other",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-28T00:29:56Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Agile/Scrum",
-    "JavaScript",
-    "MySQL",
-    "Node.js",
-    "PHP",
-    "React"
-   ]
-  },
-  {
    "id": "d50372c143e2b508",
    "title": "Language Alignment & Resource Partner (Lithuanian) - Freelance AI Trainer Projec",
    "company": "Invisible Technologies",
@@ -678,27 +691,6 @@
    "published_at": "2026-11-28T00:21:37Z",
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
    "skills": []
-  },
-  {
-   "id": "b4140a3b97d522b7",
-   "title": "🌍 Junior Machine Learning Engineer, Remote- Contract",
-   "company": "Xperteez Technology",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/junior-machine-learning-engineer-remote-contract?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Data",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-28T00:20:27Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Machine Learning",
-    "Python",
-    "Statistics"
-   ]
   },
   {
    "id": "df7d37420f767cd4",
@@ -1224,6 +1216,23 @@
    ]
   },
   {
+   "id": "cc5f4ab33167afd9",
+   "title": "Remote Client Support Representative",
+   "company": "Sweetcarolinatravels",
+   "url": "https://himalayas.app/companies/sweetcarolinatravels/jobs/remote-client-support-representative?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +37 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "IT Support",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-19T17:03:23Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": []
+  },
+  {
    "id": "87c5139caa836620",
    "title": "Internship",
    "company": "Acklen Avenue",
@@ -1241,23 +1250,6 @@
    "skills": [
     "Agile/Scrum"
    ]
-  },
-  {
-   "id": "cc5f4ab33167afd9",
-   "title": "Remote Client Support Representative",
-   "company": "Sweetcarolinatravels",
-   "url": "https://himalayas.app/companies/sweetcarolinatravels/jobs/remote-client-support-representative?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +37 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "IT Support",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:03:23Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": []
   },
   {
    "id": "f1d706a0838c3d5a",
@@ -1359,6 +1351,26 @@
    ]
   },
   {
+   "id": "df497e687f6a0afe",
+   "title": "Admin and data analyst Assistant (ZM0625)",
+   "company": "Virtual Talent Latam",
+   "url": "https://himalayas.app/companies/virtual-talent-latam/jobs/admin-and-data-analyst-assistant-zm0625?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +44 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-19T17:02:46Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Excel",
+    "Statistics"
+   ]
+  },
+  {
    "id": "27b3213d17256478",
    "title": "React Developer Jr.",
    "company": "Flux IT",
@@ -1395,26 +1407,6 @@
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
    "skills": [
     "Figma"
-   ]
-  },
-  {
-   "id": "df497e687f6a0afe",
-   "title": "Admin and data analyst Assistant (ZM0625)",
-   "company": "Virtual Talent Latam",
-   "url": "https://himalayas.app/companies/virtual-talent-latam/jobs/admin-and-data-analyst-assistant-zm0625?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +44 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:02:46Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Excel",
-    "Statistics"
    ]
   },
   {
@@ -1602,6 +1594,23 @@
    "language": "en",
    "published_at": "2026-11-12T19:30:19Z",
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": []
+  },
+  {
+   "id": "bfdc29d4bb61b67b",
+   "title": "Part-time Virtual Medical Assistant | New York Mental Health Practice",
+   "company": "Ataraxis Management",
+   "url": "https://himalayas.app/companies/ataraxis-management/jobs/part-time-virtual-medical-assistant-new-york-mental-health-practice-9166709959?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +45 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-12T17:29:57Z",
+   "first_seen_at": "2026-12-12T03:02:24.361058Z",
    "skills": []
   },
   {

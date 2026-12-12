@@ -1,69 +1,63 @@
 {
- "generated_at": "2026-12-11T03:04:09.855288Z",
+ "generated_at": "2026-12-12T03:03:55.337253Z",
  "top_n": 15,
  "overall": [
   {
    "name": "Python",
    "category": "Languages",
    "count": 15,
-   "pct": 17.2
+   "pct": 17.0
   },
   {
    "name": "SQL",
    "category": "Languages",
    "count": 14,
-   "pct": 16.1
+   "pct": 15.9
   },
   {
-   "name": "JavaScript",
-   "category": "Languages",
-   "count": 12,
-   "pct": 13.8
+   "name": "Data Annotation",
+   "category": "AI & ML",
+   "count": 11,
+   "pct": 12.5
   },
   {
    "name": "Excel",
    "category": "Data & BI",
    "count": 11,
-   "pct": 12.6
+   "pct": 12.5
   },
   {
    "name": "Git",
    "category": "Tools & Practices",
    "count": 11,
-   "pct": 12.6
+   "pct": 12.5
   },
   {
-   "name": "Data Annotation",
-   "category": "AI & ML",
-   "count": 10,
-   "pct": 11.5
-  },
-  {
-   "name": "Linux",
-   "category": "Cloud & DevOps",
-   "count": 10,
-   "pct": 11.5
+   "name": "JavaScript",
+   "category": "Languages",
+   "count": 11,
+   "pct": 12.5
   },
   {
    "name": "Agile/Scrum",
    "category": "Tools & Practices",
    "count": 9,
-   "pct": 10.3
+   "pct": 10.2
   },
   {
-   "name": "CSS",
-   "category": "Frontend",
-   "count": 8,
-   "pct": 9.2
+   "name": "Linux",
+   "category": "Cloud & DevOps",
+   "count": 9,
+   "pct": 10.2
   },
   {
    "name": "HTML",
    "category": "Frontend",
    "count": 8,
-   "pct": 9.2
+   "pct": 9.1
   },
   {
-   "name": "React",
+   "name": "CSS",
    "category": "Frontend",
    "count": 7,
    "pct": 8.0
@@ -72,13 +66,19 @@
    "name": "PHP",
    "category": "Languages",
    "count": 6,
-   "pct": 6.9
+   "pct": 6.8
+  },
+  {
+   "name": "React",
+   "category": "Frontend",
+   "count": 6,
+   "pct": 6.8
   },
   {
    "name": "Statistics",
    "category": "Data & BI",
    "count": 6,
-   "pct": 6.9
+   "pct": 6.8
   },
   {
    "name": "CI/CD",
@@ -96,94 +96,94 @@
  "by_role": {
   "Development": [
    {
-    "name": "JavaScript",
-    "category": "Languages",
-    "count": 8,
-    "pct": 44.4
-   },
-   {
     "name": "Git",
     "category": "Tools & Practices",
     "count": 7,
-    "pct": 38.9
+    "pct": 41.2
    },
    {
-    "name": "CSS",
-    "category": "Frontend",
-    "count": 6,
-    "pct": 33.3
+    "name": "JavaScript",
+    "category": "Languages",
+    "count": 7,
+    "pct": 41.2
    },
    {
     "name": "HTML",
     "category": "Frontend",
     "count": 6,
-    "pct": 33.3
+    "pct": 35.3
    },
    {
     "name": "Python",
     "category": "Languages",
     "count": 6,
-    "pct": 33.3
-   },
-   {
-    "name": "React",
-    "category": "Frontend",
-    "count": 6,
-    "pct": 33.3
+    "pct": 35.3
    },
    {
     "name": "CI/CD",
     "category": "Cloud & DevOps",
     "count": 5,
-    "pct": 27.8
+    "pct": 29.4
+   },
+   {
+    "name": "CSS",
+    "category": "Frontend",
+    "count": 5,
+    "pct": 29.4
+   },
+   {
+    "name": "React",
+    "category": "Frontend",
+    "count": 5,
+    "pct": 29.4
    },
    {
     "name": "PHP",
     "category": "Languages",
     "count": 4,
-    "pct": 22.2
-   },
-   {
-    "name": "TypeScript",
-    "category": "Languages",
-    "count": 4,
-    "pct": 22.2
+    "pct": 23.5
    },
    {
     "name": "Agile/Scrum",
     "category": "Tools & Practices",
     "count": 3,
-    "pct": 16.7
+    "pct": 17.6
    },
    {
     "name": "GCP",
     "category": "Cloud & DevOps",
     "count": 3,
-    "pct": 16.7
+    "pct": 17.6
    },
    {
     "name": "Go",
     "category": "Languages",
     "count": 3,
-    "pct": 16.7
-   },
-   {
-    "name": "Kubernetes",
-    "category": "Cloud & DevOps",
-    "count": 3,
-    "pct": 16.7
-   },
-   {
-    "name": "Linux",
-    "category": "Cloud & DevOps",
-    "count": 3,
-    "pct": 16.7
+    "pct": 17.6
    },
    {
     "name": "SQL",
     "category": "Languages",
     "count": 3,
-    "pct": 16.7
+    "pct": 17.6
+   },
+   {
+    "name": "TypeScript",
+    "category": "Languages",
+    "count": 3,
+    "pct": 17.6
+   },
+   {
+    "name": ".NET",
+    "category": "Backend",
+    "count": 2,
+    "pct": 11.8
+   },
+   {
+    "name": "AWS",
+    "category": "Cloud & DevOps",
+    "count": 2,
+    "pct": 11.8
    }
   ],
   "QA": [
@@ -418,14 +418,14 @@
    {
     "name": "Data Annotation",
     "category": "AI & ML",
-    "count": 6,
-    "pct": 75.0
+    "count": 7,
+    "pct": 77.8
    },
    {
     "name": "Machine Learning",
     "category": "AI & ML",
     "count": 1,
-    "pct": 12.5
+    "pct": 11.1
    }
   ],
   "Admin/VA": [
@@ -433,79 +433,79 @@
     "name": "Excel",
     "category": "Data & BI",
     "count": 6,
-    "pct": 28.6
+    "pct": 27.3
    },
    {
     "name": "Help Desk Tools",
     "category": "IT & Support",
     "count": 3,
-    "pct": 14.3
+    "pct": 13.6
    },
    {
     "name": "Google Sheets",
     "category": "Data & BI",
     "count": 2,
-    "pct": 9.5
+    "pct": 9.1
    },
    {
     "name": "Agile/Scrum",
     "category": "Tools & Practices",
     "count": 1,
-    "pct": 4.8
+    "pct": 4.5
    },
    {
     "name": "CSS",
     "category": "Frontend",
     "count": 1,
-    "pct": 4.8
+    "pct": 4.5
    },
    {
     "name": "Data Annotation",
     "category": "AI & ML",
     "count": 1,
-    "pct": 4.8
+    "pct": 4.5
    },
    {
     "name": "Git",
     "category": "Tools & Practices",
     "count": 1,
-    "pct": 4.8
+    "pct": 4.5
    },
    {
     "name": "HTML",
     "category": "Frontend",
     "count": 1,
-    "pct": 4.8
+    "pct": 4.5
    },
    {
     "name": "Linux",
     "category": "Cloud & DevOps",
     "count": 1,
-    "pct": 4.8
+    "pct": 4.5
    },
    {
     "name": "MySQL",
     "category": "Databases",
     "count": 1,
-    "pct": 4.8
+    "pct": 4.5
    },
    {
     "name": "PHP",
     "category": "Languages",
     "count": 1,
-    "pct": 4.8
+    "pct": 4.5
    },
    {
     "name": "SAP",
     "category": "Tools & Practices",
     "count": 1,
-    "pct": 4.8
+    "pct": 4.5
    },
    {
     "name": "Statistics",
     "category": "Data & BI",
     "count": 1,
-    "pct": 4.8
+    "pct": 4.5
    }
   ],
   "Other": [
