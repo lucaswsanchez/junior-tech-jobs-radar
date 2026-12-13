@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-12T03:03:55.337253Z",
+ "generated_at": "2026-12-13T01:50:37.158958Z",
  "active_window_days": 7,
  "totals": {
-  "active_jobs": 88,
-  "new_last_7_days": 16,
-  "pct_english": 83.0,
+  "active_jobs": 87,
+  "new_last_7_days": 15,
+  "pct_english": 82.8,
   "pct_remote": 100.0,
   "sources": 4,
-  "tracked_all_time": 138
+  "tracked_all_time": 139
  },
  "by_role": [
   {
@@ -28,21 +28,21 @@
   },
   {
    "name": "AI/Annotation",
-   "count": 9
+   "count": 8
   },
   {
    "name": "Admin/VA",
-   "count": 22
+   "count": 21
   },
   {
    "name": "Other",
-   "count": 10
+   "count": 11
   }
  ],
  "by_language": [
   {
    "name": "en",
-   "count": 73
+   "count": 72
   },
   {
    "name": "es",
@@ -52,7 +52,7 @@
  "by_location_scope": [
   {
    "name": "Argentina",
-   "count": 65
+   "count": 64
   },
   {
    "name": "Worldwide",
@@ -66,7 +66,7 @@
  "by_seniority": [
   {
    "name": "Entry level",
-   "count": 84
+   "count": 83
   },
   {
    "name": "Junior",
@@ -76,7 +76,7 @@
  "by_source": [
   {
    "name": "Himalayas",
-   "count": 83,
+   "count": 82,
    "url": "https://himalayas.app"
   },
   {
@@ -118,7 +118,7 @@
   },
   {
    "week": "2026-10-26",
-   "count": 6
+   "count": 5
   },
   {
    "week": "2026-11-02",
@@ -142,21 +142,21 @@
   },
   {
    "week": "2026-12-07",
-   "count": 12
+   "count": 14
   }
  ],
  "last_run": {
-  "started_at": "2026-12-12T03:02:24.361058Z",
-  "finished_at": "2026-12-12T03:03:55.218257Z",
+  "started_at": "2026-12-13T01:49:07.549378Z",
+  "finished_at": "2026-12-13T01:50:37.130021Z",
   "status": "success",
-  "fetched": 842,
-  "kept": 74,
-  "inserted": 2,
+  "fetched": 837,
+  "kept": 73,
+  "inserted": 1,
   "updated": 72,
   "rejected": {
-   "duplicate": 33,
+   "duplicate": 30,
    "location": 33,
-   "seniority": 638,
+   "seniority": 637,
    "not_tech": 64
   },
   "source_stats": {
@@ -165,18 +165,17 @@
     "kept": 2
    },
    "Himalayas": {
-    "fetched": 416,
+    "fetched": 417,
     "kept": 71
    },
    "Remotive": {
-    "fetched": 13,
-    "kept": 1
+    "fetched": 12
    },
    "RemoteOK": {
     "fetched": 100
    },
    "Jobicy": {
-    "fetched": 143
+    "fetched": 138
    }
   },
   "errors": []

@@ -1,7 +1,50 @@
 {
- "generated_at": "2026-12-12T03:03:55.337253Z",
- "count": 88,
+ "generated_at": "2026-12-13T01:50:37.158958Z",
+ "count": 87,
  "jobs": [
+  {
+   "id": "6e9bf0d1e3ddffe7",
+   "title": "JR. TECHNICAL OPERATIONS ANALYST",
+   "company": "Toolbox OTT",
+   "url": "https://himalayas.app/companies/toolbox-ott/jobs/jr-technical-operations-analyst?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +44 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Other",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-12T19:49:39Z",
+   "first_seen_at": "2026-12-13T01:49:07.549378Z",
+   "skills": [
+    "AWS",
+    "Android",
+    "Python",
+    "iOS"
+   ]
+  },
+  {
+   "id": "e89382852feb0324",
+   "title": "AI Operations Analyst (Entry-Level)",
+   "company": "Motum",
+   "url": "https://himalayas.app/companies/motum/jobs/ai-operations-analyst-entry-level?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +55 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Data",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-12T16:51:58Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Data Annotation",
+    "Excel",
+    "Google Sheets"
+   ]
+  },
   {
    "id": "b4140a3b97d522b7",
    "title": "🌍 Junior Machine Learning Engineer, Remote- Contract",
@@ -637,26 +680,6 @@
    ]
   },
   {
-   "id": "1f35e5f4a6228591",
-   "title": "Language Data Quality Reviewer for Finnish - Transcriptionist (Freelance)",
-   "company": "Volga Partners",
-   "url": "https://himalayas.app/companies/volga-partners/jobs/language-data-quality-reviewer-for-finnish-transcriptionist-freelance?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +246 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "AI/Annotation",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-28T00:35:46Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Data Annotation",
-    "Machine Learning"
-   ]
-  },
-  {
    "id": "d50372c143e2b508",
    "title": "Language Alignment & Resource Partner (Lithuanian) - Freelance AI Trainer Projec",
    "company": "Invisible Technologies",
@@ -744,26 +767,6 @@
    "skills": [
     "Agile/Scrum",
     "SQL"
-   ]
-  },
-  {
-   "id": "1f50dae449d3b08e",
-   "title": "Junior Procurement Assistant / LATAM",
-   "company": "VELAIO",
-   "url": "https://himalayas.app/companies/velaio/jobs/junior-procurement-assistant-latam?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +44 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-24T21:11:19Z",
-   "first_seen_at": "2026-11-25T19:46:51.249199Z",
-   "skills": [
-    "Excel",
-    "SAP"
    ]
   },
   {
@@ -1351,26 +1354,6 @@
    ]
   },
   {
-   "id": "df497e687f6a0afe",
-   "title": "Admin and data analyst Assistant (ZM0625)",
-   "company": "Virtual Talent Latam",
-   "url": "https://himalayas.app/companies/virtual-talent-latam/jobs/admin-and-data-analyst-assistant-zm0625?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +44 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:02:46Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Excel",
-    "Statistics"
-   ]
-  },
-  {
    "id": "27b3213d17256478",
    "title": "React Developer Jr.",
    "company": "Flux IT",
@@ -1407,6 +1390,26 @@
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
    "skills": [
     "Figma"
+   ]
+  },
+  {
+   "id": "df497e687f6a0afe",
+   "title": "Admin and data analyst Assistant (ZM0625)",
+   "company": "Virtual Talent Latam",
+   "url": "https://himalayas.app/companies/virtual-talent-latam/jobs/admin-and-data-analyst-assistant-zm0625?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +44 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-19T17:02:46Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Excel",
+    "Statistics"
    ]
   },
   {
@@ -1676,27 +1679,6 @@
     "Data Annotation",
     "Excel",
     "LLMs"
-   ]
-  },
-  {
-   "id": "e89382852feb0324",
-   "title": "AI Operations Analyst (Entry-Level)",
-   "company": "Motum",
-   "url": "https://himalayas.app/companies/motum/jobs/ai-operations-analyst-entry-level?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +55 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Data",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-01T12:15:21Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Data Annotation",
-    "Excel",
-    "Google Sheets"
    ]
   },
   {
