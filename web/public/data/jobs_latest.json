@@ -1,7 +1,46 @@
 {
- "generated_at": "2026-12-13T01:50:37.158958Z",
- "count": 87,
+ "generated_at": "2026-12-14T01:36:13.508824Z",
+ "count": 86,
  "jobs": [
+  {
+   "id": "d50372c143e2b508",
+   "title": "Language Alignment & Resource Partner (Lithuanian) - Freelance AI Trainer Projec",
+   "company": "Invisible Technologies",
+   "url": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-lithuanian-freelance-ai-trainer-projec?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "AI/Annotation",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-13T17:00:32Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Data Annotation"
+   ]
+  },
+  {
+   "id": "916581768ba76a40",
+   "title": "Web Developer JR",
+   "company": "Refindable",
+   "url": "https://himalayas.app/companies/refindable/jobs/web-developer-jr?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Development",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-13T17:00:20Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "CSS",
+    "HTML"
+   ]
+  },
   {
    "id": "6e9bf0d1e3ddffe7",
    "title": "JR. TECHNICAL OPERATIONS ANALYST",
@@ -43,6 +82,31 @@
     "Data Annotation",
     "Excel",
     "Google Sheets"
+   ]
+  },
+  {
+   "id": "d7b14931e96138a3",
+   "title": "Remote Office Assistant",
+   "company": "Coalition Technologies",
+   "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+   "source": "Remotive",
+   "source_url": "https://remotive.com",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-11T20:18:13Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "CSS",
+    "Excel",
+    "Git",
+    "Google Sheets",
+    "HTML",
+    "MySQL",
+    "PHP"
    ]
   },
   {
@@ -567,25 +631,6 @@
    "skills": []
   },
   {
-   "id": "69a128c61aaac136",
-   "title": "Research Analyst - Data Annotation",
-   "company": "Mercor",
-   "url": "https://himalayas.app/companies/mercor/jobs/research-analyst-data-annotation-9511986932?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +106 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "AI/Annotation",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-12-01T17:03:22Z",
-   "first_seen_at": "2026-12-02T07:35:14.236815Z",
-   "skills": [
-    "Data Annotation"
-   ]
-  },
-  {
    "id": "0c885f25b3d68ab7",
    "title": "Bilingual Internet Evaluator - French",
    "company": "Mercor",
@@ -677,25 +722,6 @@
    "first_seen_at": "2026-11-28T17:57:05.321143Z",
    "skills": [
     "Salesforce"
-   ]
-  },
-  {
-   "id": "d50372c143e2b508",
-   "title": "Language Alignment & Resource Partner (Lithuanian) - Freelance AI Trainer Projec",
-   "company": "Invisible Technologies",
-   "url": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-lithuanian-freelance-ai-trainer-projec?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "AI/Annotation",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-28T00:29:01Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Data Annotation"
    ]
   },
   {
@@ -1124,26 +1150,6 @@
    ]
   },
   {
-   "id": "916581768ba76a40",
-   "title": "Web Developer JR",
-   "company": "Refindable",
-   "url": "https://himalayas.app/companies/refindable/jobs/web-developer-jr?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Development",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:26:47Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "CSS",
-    "HTML"
-   ]
-  },
-  {
    "id": "d8d9be60eaa478bd",
    "title": "LATAM Resident Support",
    "company": "OurAssistants",
@@ -1354,6 +1360,26 @@
    ]
   },
   {
+   "id": "df497e687f6a0afe",
+   "title": "Admin and data analyst Assistant (ZM0625)",
+   "company": "Virtual Talent Latam",
+   "url": "https://himalayas.app/companies/virtual-talent-latam/jobs/admin-and-data-analyst-assistant-zm0625?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +44 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-19T17:02:46Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Excel",
+    "Statistics"
+   ]
+  },
+  {
    "id": "27b3213d17256478",
    "title": "React Developer Jr.",
    "company": "Flux IT",
@@ -1390,26 +1416,6 @@
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
    "skills": [
     "Figma"
-   ]
-  },
-  {
-   "id": "df497e687f6a0afe",
-   "title": "Admin and data analyst Assistant (ZM0625)",
-   "company": "Virtual Talent Latam",
-   "url": "https://himalayas.app/companies/virtual-talent-latam/jobs/admin-and-data-analyst-assistant-zm0625?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +44 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:02:46Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Excel",
-    "Statistics"
    ]
   },
   {
@@ -1615,31 +1621,6 @@
    "published_at": "2026-11-12T17:29:57Z",
    "first_seen_at": "2026-12-12T03:02:24.361058Z",
    "skills": []
-  },
-  {
-   "id": "d7b14931e96138a3",
-   "title": "Remote Office Assistant",
-   "company": "Coalition Technologies",
-   "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
-   "source": "Remotive",
-   "source_url": "https://remotive.com",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-11T20:17:48Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "CSS",
-    "Excel",
-    "Git",
-    "Google Sheets",
-    "HTML",
-    "MySQL",
-    "PHP"
-   ]
   },
   {
    "id": "3e344c680eb342ad",
