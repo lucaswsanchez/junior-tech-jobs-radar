@@ -1,7 +1,60 @@
 {
- "generated_at": "2026-12-14T01:36:13.508824Z",
- "count": 86,
+ "generated_at": "2026-12-15T07:23:01.472159Z",
+ "count": 87,
  "jobs": [
+  {
+   "id": "1afcc4b0916811dd",
+   "title": "Junior Full-Stack Developer",
+   "company": "Appetiser Apps",
+   "url": "https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "Development",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-15T00:02:49Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "AWS",
+    "Agile/Scrum",
+    "Azure",
+    "CSS",
+    "GCP",
+    "Git",
+    "HTML",
+    "JavaScript",
+    "Laravel",
+    "PHP",
+    "Postman",
+    "REST APIs",
+    "SQL",
+    "TypeScript",
+    "Vue",
+    "iOS"
+   ]
+  },
+  {
+   "id": "779b7a6798be2a69",
+   "title": "Language Alignment & Resource Partner (Gujarati) - Freelance AI Trainer Project",
+   "company": "Invisible Technologies",
+   "url": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-gujarati-freelance-ai-trainer-project?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "AI/Annotation",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-13T17:01:16Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Data Annotation"
+   ]
+  },
   {
    "id": "d50372c143e2b508",
    "title": "Language Alignment & Resource Partner (Lithuanian) - Freelance AI Trainer Projec",
@@ -292,45 +345,6 @@
     "Jira",
     "Manual Testing",
     "SQL"
-   ]
-  },
-  {
-   "id": "1afcc4b0916811dd",
-   "title": "Junior Full-Stack Developer",
-   "company": "Appetiser Apps",
-   "url": "https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Development",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-12-07T16:51:55Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    ".NET",
-    "AWS",
-    "Agile/Scrum",
-    "Angular",
-    "Azure",
-    "CSS",
-    "GCP",
-    "Git",
-    "HTML",
-    "Java",
-    "JavaScript",
-    "Laravel",
-    "Node.js",
-    "PHP",
-    "Postman",
-    "REST APIs",
-    "React",
-    "SQL",
-    "TypeScript",
-    "Vue",
-    "iOS"
    ]
   },
   {
@@ -1360,26 +1374,6 @@
    ]
   },
   {
-   "id": "df497e687f6a0afe",
-   "title": "Admin and data analyst Assistant (ZM0625)",
-   "company": "Virtual Talent Latam",
-   "url": "https://himalayas.app/companies/virtual-talent-latam/jobs/admin-and-data-analyst-assistant-zm0625?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +44 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:02:46Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Excel",
-    "Statistics"
-   ]
-  },
-  {
    "id": "27b3213d17256478",
    "title": "React Developer Jr.",
    "company": "Flux IT",
@@ -1416,6 +1410,26 @@
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
    "skills": [
     "Figma"
+   ]
+  },
+  {
+   "id": "df497e687f6a0afe",
+   "title": "Admin and data analyst Assistant (ZM0625)",
+   "company": "Virtual Talent Latam",
+   "url": "https://himalayas.app/companies/virtual-talent-latam/jobs/admin-and-data-analyst-assistant-zm0625?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +44 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-19T17:02:46Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Excel",
+    "Statistics"
    ]
   },
   {
