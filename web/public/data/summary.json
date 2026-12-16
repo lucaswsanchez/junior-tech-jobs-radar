@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16T04:40:59.073138Z",
+ "generated_at": "2026-12-16T19:49:19.570531Z",
  "active_window_days": 7,
  "totals": {
   "active_jobs": 85,
-  "new_last_7_days": 16,
+  "new_last_7_days": 13,
   "pct_english": 83.5,
   "pct_remote": 100.0,
   "sources": 3,
@@ -129,45 +129,45 @@
   },
   {
    "week": "2026-12-07",
-   "count": 17
+   "count": 16
   },
   {
    "week": "2026-12-14",
-   "count": 3
+   "count": 4
   }
  ],
  "last_run": {
-  "started_at": "2026-12-16T04:39:31.768351Z",
-  "finished_at": "2026-12-16T04:40:59.026018Z",
+  "started_at": "2026-12-16T19:47:52.190931Z",
+  "finished_at": "2026-12-16T19:49:19.460359Z",
   "status": "success",
-  "fetched": 842,
-  "kept": 74,
-  "inserted": 1,
+  "fetched": 848,
+  "kept": 73,
+  "inserted": 0,
   "updated": 73,
   "rejected": {
-   "duplicate": 28,
-   "location": 32,
-   "not_tech": 59,
-   "seniority": 649
+   "duplicate": 29,
+   "location": 33,
+   "not_tech": 58,
+   "seniority": 655
   },
   "source_stats": {
    "Get on Board": {
-    "fetched": 170,
+    "fetched": 171,
     "kept": 2
    },
    "Himalayas": {
-    "fetched": 419,
-    "kept": 71
+    "fetched": 416,
+    "kept": 70
    },
    "Remotive": {
-    "fetched": 11,
+    "fetched": 12,
     "kept": 1
    },
    "RemoteOK": {
     "fetched": 100
    },
    "Jobicy": {
-    "fetched": 142
+    "fetched": 149
    }
   },
   "errors": []
