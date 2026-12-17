@@ -1,7 +1,24 @@
 {
- "generated_at": "2026-12-16T19:49:19.570531Z",
- "count": 85,
+ "generated_at": "2026-12-17T16:19:15.800376Z",
+ "count": 84,
  "jobs": [
+  {
+   "id": "f4ec6cfcfb2106b9",
+   "title": "Video Collection (LATAM) - Freelance AI Trainer Project",
+   "company": "Invisible Technologies",
+   "url": "https://jobicy.com/jobs/149160-video-collection-latam-freelance-ai-trainer-project",
+   "source": "Jobicy",
+   "source_url": "https://jobicy.com",
+   "location": "LATAM",
+   "location_scope": "LATAM",
+   "remote": true,
+   "role_type": "AI/Annotation",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-17T02:40:55Z",
+   "first_seen_at": "2026-11-19T17:00:34.033337Z",
+   "skills": []
+  },
   {
    "id": "808312129cc0998d",
    "title": "Jr. E-Commerce Assistant (Flex-Time) (Remote/Global)",
@@ -105,6 +122,25 @@
    "seniority": "Entry level",
    "language": "en",
    "published_at": "2026-12-13T17:01:16Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Data Annotation"
+   ]
+  },
+  {
+   "id": "9cbf9103a87f5e50",
+   "title": "Language Alignment & Resource Partner (Catalan) - Freelance AI Trainer Project",
+   "company": "Invisible Technologies",
+   "url": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-catalan-freelance-ai-trainer-project?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "AI/Annotation",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-13T17:00:56Z",
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
    "skills": [
     "Data Annotation"
@@ -324,23 +360,6 @@
    "skills": [
     "Cybersecurity"
    ]
-  },
-  {
-   "id": "4d0fa3a9591833c3",
-   "title": "Jr. Operations Assistant",
-   "company": "Valatam",
-   "url": "https://himalayas.app/companies/valatam/jobs/jr-operations-assistant-7792346395?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, Colombia, Ecuador, Honduras, Nicaragua, Venezuela",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-12-09T15:29:53Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": []
   },
   {
    "id": "b9d547d7934d3ad4",
@@ -1157,26 +1176,6 @@
    ]
   },
   {
-   "id": "04c1f366b69b8218",
-   "title": "Operations Assistant | Executive Support & Special Projects",
-   "company": "Pavago",
-   "url": "https://himalayas.app/companies/pavago/jobs/operations-assistant-executive-support-special-projects?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +49 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:30:49Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Excel",
-    "Google Sheets"
-   ]
-  },
-  {
    "id": "d8d9be60eaa478bd",
    "title": "LATAM Resident Support",
    "company": "OurAssistants",
@@ -1190,6 +1189,23 @@
    "seniority": "Entry level",
    "language": "en",
    "published_at": "2026-11-19T17:17:47Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": []
+  },
+  {
+   "id": "79e4c9f1757171c8",
+   "title": "Medical Virtual Assistant",
+   "company": "My VA Support, Inc.",
+   "url": "https://himalayas.app/companies/my-va-support-inc/jobs/medical-virtual-assistant?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +44 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-19T17:10:11Z",
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
    "skills": []
   },
@@ -1233,23 +1249,6 @@
     "JavaScript",
     "PHP"
    ]
-  },
-  {
-   "id": "79e4c9f1757171c8",
-   "title": "Medical Virtual Assistant",
-   "company": "My VA Support, Inc.",
-   "url": "https://himalayas.app/companies/my-va-support-inc/jobs/medical-virtual-assistant?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +44 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:10:11Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": []
   },
   {
    "id": "87c5139caa836620",
@@ -1316,6 +1315,30 @@
    ]
   },
   {
+   "id": "72d89a36d0884437",
+   "title": "Data Analyst | 100% Remote | LATAM - PH",
+   "company": "Prometeo Talent",
+   "url": "https://himalayas.app/companies/prometeo-talent/jobs/data-analyst-100-remote-latam-ph?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +44 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Data",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-19T17:02:57Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Looker",
+    "Power BI",
+    "Python",
+    "SQL",
+    "Statistics",
+    "Tableau"
+   ]
+  },
+  {
    "id": "a1c6950a62d20aff",
    "title": "Machine Learning Analyst | 100% Remote | LATAM",
    "company": "Prometeo Talent",
@@ -1342,30 +1365,6 @@
    ]
   },
   {
-   "id": "72d89a36d0884437",
-   "title": "Data Analyst | 100% Remote | LATAM - PH",
-   "company": "Prometeo Talent",
-   "url": "https://himalayas.app/companies/prometeo-talent/jobs/data-analyst-100-remote-latam-ph?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +44 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Data",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:02:57Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Looker",
-    "Power BI",
-    "Python",
-    "SQL",
-    "Statistics",
-    "Tableau"
-   ]
-  },
-  {
    "id": "3eaa7afa03640385",
    "title": "Product Manager Intern, ShopX(Rewards)",
    "company": "Sezzle",
@@ -1384,26 +1383,6 @@
     "Agile/Scrum",
     "LLMs",
     "SQL"
-   ]
-  },
-  {
-   "id": "df497e687f6a0afe",
-   "title": "Admin and data analyst Assistant (ZM0625)",
-   "company": "Virtual Talent Latam",
-   "url": "https://himalayas.app/companies/virtual-talent-latam/jobs/admin-and-data-analyst-assistant-zm0625?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +44 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:02:46Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Excel",
-    "Statistics"
    ]
   },
   {
@@ -1443,6 +1422,26 @@
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
    "skills": [
     "Figma"
+   ]
+  },
+  {
+   "id": "df497e687f6a0afe",
+   "title": "Admin and data analyst Assistant (ZM0625)",
+   "company": "Virtual Talent Latam",
+   "url": "https://himalayas.app/companies/virtual-talent-latam/jobs/admin-and-data-analyst-assistant-zm0625?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +44 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-19T17:02:46Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Excel",
+    "Statistics"
    ]
   },
   {
@@ -1707,29 +1706,6 @@
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
    "skills": [
     "Help Desk Tools"
-   ]
-  },
-  {
-   "id": "f76f0c61cea28dbe",
-   "title": "Junior IT Support Technician",
-   "company": "Bitmax Technologies, LLC",
-   "url": "https://www.getonbrd.com/jobs/junior-it-support-technician-bitmax-technologies-llc-remote",
-   "source": "Get on Board",
-   "source_url": "https://www.getonbrd.com",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "IT Support",
-   "seniority": "Junior",
-   "language": "en",
-   "published_at": "2026-08-22T22:07:04Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Help Desk Tools",
-    "Jira",
-    "Microsoft 365",
-    "Networking",
-    "Windows"
    ]
   },
   {
