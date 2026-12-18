@@ -1,7 +1,49 @@
 {
- "generated_at": "2026-12-17T16:19:15.800376Z",
- "count": 84,
+ "generated_at": "2026-12-18T16:05:11.758311Z",
+ "count": 82,
  "jobs": [
+  {
+   "id": "7465b51f0dada217",
+   "title": "Junior Ubuntu Software Engineer",
+   "company": "Canonical",
+   "url": "https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "Development",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-18T05:52:26Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "C++",
+    "CI/CD",
+    "Flutter",
+    "Go",
+    "Linux",
+    "Python",
+    "Rust"
+   ]
+  },
+  {
+   "id": "d8d9be60eaa478bd",
+   "title": "LATAM Resident Support",
+   "company": "OurAssistants",
+   "url": "https://himalayas.app/companies/ourassistants/jobs/latam-resident-support?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, Colombia, Honduras, Mexico, Nicaragua",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "IT Support",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-17T19:31:53Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": []
+  },
   {
    "id": "f4ec6cfcfb2106b9",
    "title": "Video Collection (LATAM) - Freelance AI Trainer Project",
@@ -805,23 +847,6 @@
    "skills": []
   },
   {
-   "id": "33e195442d0f8aa7",
-   "title": "Customer Support Representative (Italian Desk)",
-   "company": "Everhelp",
-   "url": "https://himalayas.app/companies/everhelp/jobs/customer-support-representative-italian-desk?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-26T00:24:32Z",
-   "first_seen_at": "2026-11-26T19:25:19.056027Z",
-   "skills": []
-  },
-  {
    "id": "dcfc91cb8a925df2",
    "title": "Business Analyst Jr.",
    "company": "Flux IT",
@@ -1033,31 +1058,6 @@
    "skills": []
   },
   {
-   "id": "7465b51f0dada217",
-   "title": "Junior Ubuntu Software Engineer",
-   "company": "Canonical",
-   "url": "https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Development",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T18:18:11Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "C++",
-    "CI/CD",
-    "Flutter",
-    "Go",
-    "Linux",
-    "Python",
-    "Rust"
-   ]
-  },
-  {
    "id": "eea6aa68cf03d673",
    "title": "SAS Programmer I",
    "company": "PSI CRO",
@@ -1174,23 +1174,6 @@
     "Linux",
     "Ruby"
    ]
-  },
-  {
-   "id": "d8d9be60eaa478bd",
-   "title": "LATAM Resident Support",
-   "company": "OurAssistants",
-   "url": "https://himalayas.app/companies/ourassistants/jobs/latam-resident-support?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, Colombia, Honduras, Mexico, Nicaragua",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "IT Support",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:17:47Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": []
   },
   {
    "id": "79e4c9f1757171c8",
@@ -1556,23 +1539,6 @@
     "Python",
     "Statistics"
    ]
-  },
-  {
-   "id": "607ceed9e49b8923",
-   "title": "Part-time Virtual Medical Assistant | New York Mental Health Practice",
-   "company": "Ataraxis Management",
-   "url": "https://himalayas.app/companies/ataraxis-management/jobs/part-time-virtual-medical-assistant-new-york-mental-health-practice-3700727090?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +45 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-12T19:30:19Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": []
   },
   {
    "id": "bfdc29d4bb61b67b",
