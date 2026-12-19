@@ -1,7 +1,41 @@
 {
- "generated_at": "2026-12-18T16:05:11.758311Z",
- "count": 82,
+ "generated_at": "2026-12-19T15:23:53.453271Z",
+ "count": 83,
  "jobs": [
+  {
+   "id": "1afcc4b0916811dd",
+   "title": "Junior Full-Stack Developer",
+   "company": "Appetiser Apps",
+   "url": "https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "Development",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-19T12:40:32Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "AWS",
+    "Agile/Scrum",
+    "Azure",
+    "CSS",
+    "GCP",
+    "Git",
+    "HTML",
+    "JavaScript",
+    "Laravel",
+    "PHP",
+    "Postman",
+    "REST APIs",
+    "SQL",
+    "TypeScript",
+    "Vue",
+    "iOS"
+   ]
+  },
   {
    "id": "7465b51f0dada217",
    "title": "Junior Ubuntu Software Engineer",
@@ -15,7 +49,7 @@
    "role_type": "Development",
    "seniority": "Entry level",
    "language": "en",
-   "published_at": "2026-12-18T05:52:26Z",
+   "published_at": "2026-12-18T21:18:22Z",
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
    "skills": [
     "C++",
@@ -25,6 +59,26 @@
     "Linux",
     "Python",
     "Rust"
+   ]
+  },
+  {
+   "id": "e4f488f7d07e8927",
+   "title": "Entry-Level Remote Job - Generative AI Content Reviewer",
+   "company": "Rise Data Labs",
+   "url": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "Other",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-18T19:31:53Z",
+   "first_seen_at": "2026-11-30T23:08:03.496311Z",
+   "skills": [
+    "Data Annotation",
+    "Generative AI"
    ]
   },
   {
@@ -114,40 +168,6 @@
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
    "skills": [
     "Data Annotation"
-   ]
-  },
-  {
-   "id": "1afcc4b0916811dd",
-   "title": "Junior Full-Stack Developer",
-   "company": "Appetiser Apps",
-   "url": "https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Development",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-12-15T00:02:49Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "AWS",
-    "Agile/Scrum",
-    "Azure",
-    "CSS",
-    "GCP",
-    "Git",
-    "HTML",
-    "JavaScript",
-    "Laravel",
-    "PHP",
-    "Postman",
-    "REST APIs",
-    "SQL",
-    "TypeScript",
-    "Vue",
-    "iOS"
    ]
   },
   {
@@ -606,6 +626,23 @@
    ]
   },
   {
+   "id": "5dc2023722fa8c28",
+   "title": "Customer service agent - Remote",
+   "company": "Influx",
+   "url": "https://himalayas.app/companies/influx/jobs/customer-service-agent-remote?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-04T19:33:21Z",
+   "first_seen_at": "2026-12-19T15:22:26.422720Z",
+   "skills": []
+  },
+  {
    "id": "cd1df5f800876cd2",
    "title": "Junior Software Engineer (Argentina)",
    "company": "Sezzle",
@@ -771,26 +808,6 @@
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
    "skills": [
     "Agile/Scrum"
-   ]
-  },
-  {
-   "id": "e4f488f7d07e8927",
-   "title": "Entry-Level Remote Job - Generative AI Content Reviewer",
-   "company": "Rise Data Labs",
-   "url": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Other",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-30T15:25:12Z",
-   "first_seen_at": "2026-11-30T23:08:03.496311Z",
-   "skills": [
-    "Data Annotation",
-    "Generative AI"
    ]
   },
   {
@@ -1041,23 +1058,6 @@
    "skills": []
   },
   {
-   "id": "38e10d5de5c86301",
-   "title": "Telecommunications Customer Support Specialist",
-   "company": "micro1",
-   "url": "https://himalayas.app/companies/micro1/jobs/telecommunications-customer-support-specialist?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-20T11:20:39Z",
-   "first_seen_at": "2026-11-20T18:20:43.832903Z",
-   "skills": []
-  },
-  {
    "id": "eea6aa68cf03d673",
    "title": "SAS Programmer I",
    "company": "PSI CRO",
@@ -1176,23 +1176,6 @@
    ]
   },
   {
-   "id": "79e4c9f1757171c8",
-   "title": "Medical Virtual Assistant",
-   "company": "My VA Support, Inc.",
-   "url": "https://himalayas.app/companies/my-va-support-inc/jobs/medical-virtual-assistant?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +44 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:10:11Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": []
-  },
-  {
    "id": "cf036829bdda224a",
    "title": "Player Support (Confidential- LATAM)",
    "company": "Pole To Win International",
@@ -1210,6 +1193,23 @@
    "skills": [
     "Windows"
    ]
+  },
+  {
+   "id": "79e4c9f1757171c8",
+   "title": "Medical Virtual Assistant",
+   "company": "My VA Support, Inc.",
+   "url": "https://himalayas.app/companies/my-va-support-inc/jobs/medical-virtual-assistant?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +44 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-19T17:10:11Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": []
   },
   {
    "id": "ea8acfcdcb714a41",
@@ -1469,6 +1469,46 @@
     "Oracle DB",
     "SQL",
     "Windows"
+   ]
+  },
+  {
+   "id": "043c31e4f3353222",
+   "title": "Developer/Programmer (LATAM only)",
+   "company": "My VA Support, Inc.",
+   "url": "https://himalayas.app/companies/my-va-support-inc/jobs/developer-programmer-latam-only?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +44 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Development",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-19T16:39:52Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "AWS",
+    "CI/CD",
+    "CSS",
+    "Cypress",
+    "Docker",
+    "Git",
+    "GitHub",
+    "GitHub Actions",
+    "JUnit",
+    "Java",
+    "Jest",
+    "Kotlin",
+    "Linux",
+    "PostgreSQL",
+    "Postman",
+    "REST APIs",
+    "React",
+    "React Native",
+    "Spring Boot",
+    "Tailwind CSS",
+    "Test Automation",
+    "TypeScript"
    ]
   },
   {

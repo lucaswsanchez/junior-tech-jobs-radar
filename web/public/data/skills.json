@@ -1,96 +1,96 @@
 {
- "generated_at": "2026-12-18T16:05:11.758311Z",
+ "generated_at": "2026-12-19T15:23:53.453271Z",
  "top_n": 15,
  "overall": [
   {
    "name": "Python",
    "category": "Languages",
    "count": 15,
-   "pct": 18.3
+   "pct": 18.1
   },
   {
    "name": "SQL",
    "category": "Languages",
    "count": 14,
-   "pct": 17.1
+   "pct": 16.9
+  },
+  {
+   "name": "Git",
+   "category": "Tools & Practices",
+   "count": 11,
+   "pct": 13.3
   },
   {
    "name": "Data Annotation",
    "category": "AI & ML",
    "count": 10,
-   "pct": 12.2
-  },
-  {
-   "name": "Git",
-   "category": "Tools & Practices",
-   "count": 10,
-   "pct": 12.2
+   "pct": 12.0
   },
   {
    "name": "JavaScript",
    "category": "Languages",
    "count": 10,
-   "pct": 12.2
+   "pct": 12.0
+  },
+  {
+   "name": "Linux",
+   "category": "Cloud & DevOps",
+   "count": 10,
+   "pct": 12.0
   },
   {
    "name": "Excel",
    "category": "Data & BI",
    "count": 9,
-   "pct": 11.0
-  },
-  {
-   "name": "Linux",
-   "category": "Cloud & DevOps",
-   "count": 9,
-   "pct": 11.0
+   "pct": 10.8
   },
   {
    "name": "Agile/Scrum",
    "category": "Tools & Practices",
    "count": 8,
-   "pct": 9.8
+   "pct": 9.6
+  },
+  {
+   "name": "CSS",
+   "category": "Frontend",
+   "count": 8,
+   "pct": 9.6
   },
   {
    "name": "HTML",
    "category": "Frontend",
    "count": 8,
-   "pct": 9.8
+   "pct": 9.6
   },
   {
-   "name": "CSS",
-   "category": "Frontend",
-   "count": 7,
-   "pct": 8.5
+   "name": "AWS",
+   "category": "Cloud & DevOps",
+   "count": 6,
+   "pct": 7.2
+  },
+  {
+   "name": "CI/CD",
+   "category": "Cloud & DevOps",
+   "count": 6,
+   "pct": 7.2
   },
   {
    "name": "PHP",
    "category": "Languages",
    "count": 6,
-   "pct": 7.3
+   "pct": 7.2
+  },
+  {
+   "name": "React",
+   "category": "Frontend",
+   "count": 6,
+   "pct": 7.2
   },
   {
    "name": "Statistics",
    "category": "Data & BI",
    "count": 6,
-   "pct": 7.3
-  },
-  {
-   "name": "AWS",
-   "category": "Cloud & DevOps",
-   "count": 5,
-   "pct": 6.1
-  },
-  {
-   "name": "CI/CD",
-   "category": "Cloud & DevOps",
-   "count": 5,
-   "pct": 6.1
-  },
-  {
-   "name": "GCP",
-   "category": "Cloud & DevOps",
-   "count": 5,
-   "pct": 6.1
+   "pct": 7.2
   }
  ],
  "by_role": {
@@ -98,92 +98,92 @@
    {
     "name": "Git",
     "category": "Tools & Practices",
+    "count": 7,
+    "pct": 41.2
+   },
+   {
+    "name": "CI/CD",
+    "category": "Cloud & DevOps",
     "count": 6,
-    "pct": 37.5
+    "pct": 35.3
+   },
+   {
+    "name": "CSS",
+    "category": "Frontend",
+    "count": 6,
+    "pct": 35.3
    },
    {
     "name": "HTML",
     "category": "Frontend",
     "count": 6,
-    "pct": 37.5
+    "pct": 35.3
    },
    {
     "name": "JavaScript",
     "category": "Languages",
     "count": 6,
-    "pct": 37.5
-   },
-   {
-    "name": "CI/CD",
-    "category": "Cloud & DevOps",
-    "count": 5,
-    "pct": 31.2
-   },
-   {
-    "name": "CSS",
-    "category": "Frontend",
-    "count": 5,
-    "pct": 31.2
+    "pct": 35.3
    },
    {
     "name": "Python",
     "category": "Languages",
     "count": 5,
-    "pct": 31.2
+    "pct": 29.4
+   },
+   {
+    "name": "React",
+    "category": "Frontend",
+    "count": 5,
+    "pct": 29.4
    },
    {
     "name": "PHP",
     "category": "Languages",
     "count": 4,
-    "pct": 25.0
+    "pct": 23.5
    },
    {
-    "name": "React",
-    "category": "Frontend",
+    "name": "TypeScript",
+    "category": "Languages",
     "count": 4,
-    "pct": 25.0
+    "pct": 23.5
+   },
+   {
+    "name": "AWS",
+    "category": "Cloud & DevOps",
+    "count": 3,
+    "pct": 17.6
    },
    {
     "name": "Agile/Scrum",
     "category": "Tools & Practices",
     "count": 3,
-    "pct": 18.8
+    "pct": 17.6
    },
    {
     "name": "GCP",
     "category": "Cloud & DevOps",
     "count": 3,
-    "pct": 18.8
+    "pct": 17.6
    },
    {
     "name": "Go",
     "category": "Languages",
     "count": 3,
-    "pct": 18.8
+    "pct": 17.6
+   },
+   {
+    "name": "Linux",
+    "category": "Cloud & DevOps",
+    "count": 3,
+    "pct": 17.6
    },
    {
     "name": "SQL",
     "category": "Languages",
     "count": 3,
-    "pct": 18.8
-   },
-   {
-    "name": "TypeScript",
-    "category": "Languages",
-    "count": 3,
-    "pct": 18.8
-   },
-   {
-    "name": "AWS",
-    "category": "Cloud & DevOps",
-    "count": 2,
-    "pct": 12.5
-   },
-   {
-    "name": "Azure",
-    "category": "Cloud & DevOps",
-    "count": 2,
-    "pct": 12.5
+    "pct": 17.6
    }
   ],
   "QA": [
