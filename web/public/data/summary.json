@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-19T15:23:53.453271Z",
+ "generated_at": "2026-12-20T15:35:23.921608Z",
  "active_window_days": 7,
  "totals": {
-  "active_jobs": 83,
+  "active_jobs": 85,
   "new_last_7_days": 14,
-  "pct_english": 83.1,
+  "pct_english": 83.5,
   "pct_remote": 100.0,
   "sources": 4,
-  "tracked_all_time": 141
+  "tracked_all_time": 143
  },
  "by_role": [
   {
    "name": "Development",
-   "count": 17
+   "count": 19
   },
   {
    "name": "QA",
@@ -42,7 +42,7 @@
  "by_language": [
   {
    "name": "en",
-   "count": 69
+   "count": 71
   },
   {
    "name": "es",
@@ -52,11 +52,11 @@
  "by_location_scope": [
   {
    "name": "Argentina",
-   "count": 59
+   "count": 60
   },
   {
    "name": "Worldwide",
-   "count": 23
+   "count": 24
   },
   {
    "name": "LATAM",
@@ -66,7 +66,7 @@
  "by_seniority": [
   {
    "name": "Entry level",
-   "count": 81
+   "count": 83
   },
   {
    "name": "Junior",
@@ -76,7 +76,7 @@
  "by_source": [
   {
    "name": "Himalayas",
-   "count": 79,
+   "count": 81,
    "url": "https://himalayas.app"
   },
   {
@@ -142,41 +142,41 @@
   },
   {
    "week": "2026-12-14",
-   "count": 8
+   "count": 10
   }
  ],
  "last_run": {
-  "started_at": "2026-12-19T15:22:26.422720Z",
-  "finished_at": "2026-12-19T15:23:53.383318Z",
+  "started_at": "2026-12-20T15:33:57.352803Z",
+  "finished_at": "2026-12-20T15:35:23.885811Z",
   "status": "success",
-  "fetched": 843,
-  "kept": 75,
-  "inserted": 1,
-  "updated": 74,
+  "fetched": 828,
+  "kept": 74,
+  "inserted": 2,
+  "updated": 72,
   "rejected": {
-   "duplicate": 28,
+   "duplicate": 26,
    "location": 36,
-   "seniority": 649,
-   "not_tech": 55
+   "seniority": 636,
+   "not_tech": 56
   },
   "source_stats": {
    "Get on Board": {
-    "fetched": 175,
-    "kept": 2
+    "fetched": 173,
+    "kept": 1
    },
    "Himalayas": {
     "fetched": 414,
     "kept": 71
    },
    "Remotive": {
-    "fetched": 13,
+    "fetched": 14,
     "kept": 1
    },
    "RemoteOK": {
     "fetched": 99
    },
    "Jobicy": {
-    "fetched": 142,
+    "fetched": 128,
     "kept": 1
    }
   },

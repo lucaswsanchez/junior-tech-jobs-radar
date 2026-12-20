@@ -1,7 +1,49 @@
 {
- "generated_at": "2026-12-19T15:23:53.453271Z",
- "count": 83,
+ "generated_at": "2026-12-20T15:35:23.921608Z",
+ "count": 85,
  "jobs": [
+  {
+   "id": "81b77a940c213eac",
+   "title": "Junior Security Research Engineer",
+   "company": "Proofpoint",
+   "url": "https://himalayas.app/companies/proofpoint/jobs/junior-security-research-engineer?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Development",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-20T10:46:34Z",
+   "first_seen_at": "2026-12-20T15:33:57.352803Z",
+   "skills": [
+    "Cybersecurity",
+    "Python"
+   ]
+  },
+  {
+   "id": "4fc5d20205abdf00",
+   "title": "Product Security Engineer - Junior+",
+   "company": "Banco Plata, S.A., Institución de Banca Múltiple",
+   "url": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "Development",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-19T19:39:25Z",
+   "first_seen_at": "2026-12-20T15:33:57.352803Z",
+   "skills": [
+    "Android",
+    "LLMs",
+    "Python",
+    "iOS"
+   ]
+  },
   {
    "id": "1afcc4b0916811dd",
    "title": "Junior Full-Stack Developer",
