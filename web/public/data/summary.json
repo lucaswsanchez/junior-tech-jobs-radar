@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-20T15:35:23.921608Z",
+ "generated_at": "2026-12-21T19:41:51.937051Z",
  "active_window_days": 7,
  "totals": {
-  "active_jobs": 85,
-  "new_last_7_days": 14,
-  "pct_english": 83.5,
+  "active_jobs": 84,
+  "new_last_7_days": 10,
+  "pct_english": 83.3,
   "pct_remote": 100.0,
   "sources": 4,
   "tracked_all_time": 143
@@ -28,21 +28,21 @@
   },
   {
    "name": "AI/Annotation",
-   "count": 9
+   "count": 10
   },
   {
    "name": "Admin/VA",
-   "count": 16
+   "count": 15
   },
   {
    "name": "Other",
-   "count": 12
+   "count": 11
   }
  ],
  "by_language": [
   {
    "name": "en",
-   "count": 71
+   "count": 70
   },
   {
    "name": "es",
@@ -52,7 +52,7 @@
  "by_location_scope": [
   {
    "name": "Argentina",
-   "count": 60
+   "count": 59
   },
   {
    "name": "Worldwide",
@@ -66,7 +66,7 @@
  "by_seniority": [
   {
    "name": "Entry level",
-   "count": 83
+   "count": 82
   },
   {
    "name": "Junior",
@@ -76,7 +76,7 @@
  "by_source": [
   {
    "name": "Himalayas",
-   "count": 81,
+   "count": 80,
    "url": "https://himalayas.app"
   },
   {
@@ -96,10 +96,6 @@
   }
  ],
  "weekly": [
-  {
-   "week": "2026-09-28",
-   "count": 0
-  },
   {
    "week": "2026-10-05",
    "count": 1
@@ -142,41 +138,45 @@
   },
   {
    "week": "2026-12-14",
-   "count": 10
+   "count": 9
+  },
+  {
+   "week": "2026-12-21",
+   "count": 1
   }
  ],
  "last_run": {
-  "started_at": "2026-12-20T15:33:57.352803Z",
-  "finished_at": "2026-12-20T15:35:23.885811Z",
+  "started_at": "2026-12-21T19:40:24.816309Z",
+  "finished_at": "2026-12-21T19:41:51.865470Z",
   "status": "success",
-  "fetched": 828,
-  "kept": 74,
-  "inserted": 2,
-  "updated": 72,
+  "fetched": 811,
+  "kept": 70,
+  "inserted": 0,
+  "updated": 70,
   "rejected": {
-   "duplicate": 26,
-   "location": 36,
-   "seniority": 636,
+   "duplicate": 27,
+   "location": 37,
+   "seniority": 621,
    "not_tech": 56
   },
   "source_stats": {
    "Get on Board": {
-    "fetched": 173,
+    "fetched": 170,
     "kept": 1
    },
    "Himalayas": {
     "fetched": 414,
-    "kept": 71
+    "kept": 67
    },
    "Remotive": {
-    "fetched": 14,
+    "fetched": 13,
     "kept": 1
    },
    "RemoteOK": {
     "fetched": 99
    },
    "Jobicy": {
-    "fetched": 128,
+    "fetched": 115,
     "kept": 1
    }
   },

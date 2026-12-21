@@ -1,7 +1,29 @@
 {
- "generated_at": "2026-12-20T15:35:23.921608Z",
- "count": 85,
+ "generated_at": "2026-12-21T19:41:51.937051Z",
+ "count": 84,
  "jobs": [
+  {
+   "id": "4fc5d20205abdf00",
+   "title": "Product Security Engineer - Junior+",
+   "company": "Banco Plata, S.A., Institución de Banca Múltiple",
+   "url": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "Development",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-21T14:47:06Z",
+   "first_seen_at": "2026-12-20T15:33:57.352803Z",
+   "skills": [
+    "Android",
+    "LLMs",
+    "Python",
+    "iOS"
+   ]
+  },
   {
    "id": "81b77a940c213eac",
    "title": "Junior Security Research Engineer",
@@ -20,28 +42,6 @@
    "skills": [
     "Cybersecurity",
     "Python"
-   ]
-  },
-  {
-   "id": "4fc5d20205abdf00",
-   "title": "Product Security Engineer - Junior+",
-   "company": "Banco Plata, S.A., Institución de Banca Múltiple",
-   "url": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Development",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-12-19T19:39:25Z",
-   "first_seen_at": "2026-12-20T15:33:57.352803Z",
-   "skills": [
-    "Android",
-    "LLMs",
-    "Python",
-    "iOS"
    ]
   },
   {
@@ -376,30 +376,6 @@
     "Machine Learning",
     "Python",
     "Statistics"
-   ]
-  },
-  {
-   "id": "ecc7d7f6576fd09a",
-   "title": "Junior Project Manager for eCommerce projects",
-   "company": "Scandiweb",
-   "url": "https://himalayas.app/companies/scandiweb/jobs/junior-project-manager-for-ecommerce-projects-3824253510?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Other",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-12-11T16:41:35Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Agile/Scrum",
-    "JavaScript",
-    "MySQL",
-    "Node.js",
-    "PHP",
-    "React"
    ]
   },
   {
@@ -872,6 +848,25 @@
    ]
   },
   {
+   "id": "a767c4b8ebfce992",
+   "title": "Language Alignment & Resource Partner (Amharic) - Freelance AI Trainer Project",
+   "company": "Invisible Technologies",
+   "url": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-amharic-freelance-ai-trainer-project?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "AI/Annotation",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-28T00:29:02Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Data Annotation"
+   ]
+  },
+  {
    "id": "3a49047083ac8fd4",
    "title": "Junior Administrative Assistant - LATAM",
    "company": "Valatam",
@@ -923,25 +918,6 @@
    "skills": [
     "Agile/Scrum",
     "SQL"
-   ]
-  },
-  {
-   "id": "4b79a4efb91d2c68",
-   "title": "Retail Customer Support Specialist",
-   "company": "micro1",
-   "url": "https://himalayas.app/companies/micro1/jobs/retail-customer-support-specialist?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-23T22:20:22Z",
-   "first_seen_at": "2026-11-20T18:20:43.832903Z",
-   "skills": [
-    "Data Annotation"
    ]
   },
   {
@@ -1411,6 +1387,26 @@
    ]
   },
   {
+   "id": "df497e687f6a0afe",
+   "title": "Admin and data analyst Assistant (ZM0625)",
+   "company": "Virtual Talent Latam",
+   "url": "https://himalayas.app/companies/virtual-talent-latam/jobs/admin-and-data-analyst-assistant-zm0625?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +44 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-19T17:02:46Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Excel",
+    "Statistics"
+   ]
+  },
+  {
    "id": "27b3213d17256478",
    "title": "React Developer Jr.",
    "company": "Flux IT",
@@ -1447,26 +1443,6 @@
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
    "skills": [
     "Figma"
-   ]
-  },
-  {
-   "id": "df497e687f6a0afe",
-   "title": "Admin and data analyst Assistant (ZM0625)",
-   "company": "Virtual Talent Latam",
-   "url": "https://himalayas.app/companies/virtual-talent-latam/jobs/admin-and-data-analyst-assistant-zm0625?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +44 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:02:46Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Excel",
-    "Statistics"
    ]
   },
   {
