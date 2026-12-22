@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:41:51.937051Z",
+ "generated_at": "2026-12-22T17:25:36.942716Z",
  "top_n": 15,
  "overall": [
   {
@@ -11,8 +11,8 @@
   {
    "name": "SQL",
    "category": "Languages",
-   "count": 14,
-   "pct": 16.7
+   "count": 15,
+   "pct": 17.9
   },
   {
    "name": "Git",
@@ -21,22 +21,16 @@
    "pct": 13.1
   },
   {
-   "name": "Data Annotation",
-   "category": "AI & ML",
-   "count": 10,
-   "pct": 11.9
-  },
-  {
    "name": "Linux",
    "category": "Cloud & DevOps",
-   "count": 10,
-   "pct": 11.9
+   "count": 11,
+   "pct": 13.1
   },
   {
    "name": "Excel",
    "category": "Data & BI",
-   "count": 9,
-   "pct": 10.7
+   "count": 10,
+   "pct": 11.9
   },
   {
    "name": "JavaScript",
@@ -47,6 +41,12 @@
   {
    "name": "CSS",
    "category": "Frontend",
+   "count": 8,
+   "pct": 9.5
+  },
+  {
+   "name": "Data Annotation",
+   "category": "AI & ML",
    "count": 8,
    "pct": 9.5
   },
@@ -75,6 +75,12 @@
    "pct": 7.1
   },
   {
+   "name": "Machine Learning",
+   "category": "AI & ML",
+   "count": 6,
+   "pct": 7.1
+  },
+  {
    "name": "Statistics",
    "category": "Data & BI",
    "count": 6,
@@ -83,12 +89,6 @@
   {
    "name": "Cybersecurity",
    "category": "IT & Support",
-   "count": 5,
-   "pct": 6.0
-  },
-  {
-   "name": "GCP",
-   "category": "Cloud & DevOps",
    "count": 5,
    "pct": 6.0
   }
@@ -191,43 +191,67 @@
     "name": "Agile/Scrum",
     "category": "Tools & Practices",
     "count": 2,
-    "pct": 33.3
+    "pct": 28.6
+   },
+   {
+    "name": "Excel",
+    "category": "Data & BI",
+    "count": 2,
+    "pct": 28.6
    },
    {
     "name": "Manual Testing",
     "category": "Testing & QA",
     "count": 2,
-    "pct": 33.3
+    "pct": 28.6
+   },
+   {
+    "name": "Android",
+    "category": "Mobile",
+    "count": 1,
+    "pct": 14.3
    },
    {
     "name": "Data Annotation",
     "category": "AI & ML",
     "count": 1,
-    "pct": 16.7
-   },
-   {
-    "name": "Excel",
-    "category": "Data & BI",
-    "count": 1,
-    "pct": 16.7
+    "pct": 14.3
    },
    {
     "name": "Jira",
     "category": "Tools & Practices",
     "count": 1,
-    "pct": 16.7
+    "pct": 14.3
    },
    {
     "name": "LLMs",
     "category": "AI & ML",
     "count": 1,
-    "pct": 16.7
+    "pct": 14.3
+   },
+   {
+    "name": "Machine Learning",
+    "category": "AI & ML",
+    "count": 1,
+    "pct": 14.3
+   },
+   {
+    "name": "NLP",
+    "category": "AI & ML",
+    "count": 1,
+    "pct": 14.3
    },
    {
     "name": "SQL",
     "category": "Languages",
     "count": 1,
-    "pct": 16.7
+    "pct": 14.3
+   },
+   {
+    "name": "iOS",
+    "category": "Mobile",
+    "count": 1,
+    "pct": 14.3
    }
   ],
   "Data": [
@@ -418,8 +442,8 @@
    {
     "name": "Data Annotation",
     "category": "AI & ML",
-    "count": 7,
-    "pct": 70.0
+    "count": 5,
+    "pct": 62.5
    }
   ],
   "Admin/VA": [
@@ -427,61 +451,73 @@
     "name": "Excel",
     "category": "Data & BI",
     "count": 4,
-    "pct": 26.7
+    "pct": 23.5
    },
    {
     "name": "Help Desk Tools",
     "category": "IT & Support",
-    "count": 3,
-    "pct": 20.0
+    "count": 4,
+    "pct": 23.5
+   },
+   {
+    "name": "Linux",
+    "category": "Cloud & DevOps",
+    "count": 2,
+    "pct": 11.8
    },
    {
     "name": "CSS",
     "category": "Frontend",
     "count": 1,
-    "pct": 6.7
+    "pct": 5.9
    },
    {
     "name": "Git",
     "category": "Tools & Practices",
     "count": 1,
-    "pct": 6.7
+    "pct": 5.9
    },
    {
     "name": "Google Sheets",
     "category": "Data & BI",
     "count": 1,
-    "pct": 6.7
+    "pct": 5.9
    },
    {
     "name": "HTML",
     "category": "Frontend",
     "count": 1,
-    "pct": 6.7
+    "pct": 5.9
    },
    {
-    "name": "Linux",
+    "name": "Kubernetes",
     "category": "Cloud & DevOps",
     "count": 1,
-    "pct": 6.7
+    "pct": 5.9
    },
    {
     "name": "MySQL",
     "category": "Databases",
     "count": 1,
-    "pct": 6.7
+    "pct": 5.9
    },
    {
     "name": "PHP",
     "category": "Languages",
     "count": 1,
-    "pct": 6.7
+    "pct": 5.9
+   },
+   {
+    "name": "SQL",
+    "category": "Languages",
+    "count": 1,
+    "pct": 5.9
    },
    {
     "name": "Statistics",
     "category": "Data & BI",
     "count": 1,
-    "pct": 6.7
+    "pct": 5.9
    }
   ],
   "Other": [
@@ -489,91 +525,91 @@
     "name": "Linux",
     "category": "Cloud & DevOps",
     "count": 3,
-    "pct": 27.3
+    "pct": 30.0
    },
    {
     "name": "SQL",
     "category": "Languages",
     "count": 3,
-    "pct": 27.3
+    "pct": 30.0
    },
    {
     "name": "AWS",
     "category": "Cloud & DevOps",
     "count": 2,
-    "pct": 18.2
+    "pct": 20.0
    },
    {
     "name": "Agile/Scrum",
     "category": "Tools & Practices",
     "count": 2,
-    "pct": 18.2
-   },
-   {
-    "name": "Android",
-    "category": "Mobile",
-    "count": 2,
-    "pct": 18.2
+    "pct": 20.0
    },
    {
     "name": "Python",
     "category": "Languages",
     "count": 2,
-    "pct": 18.2
+    "pct": 20.0
    },
    {
-    "name": "iOS",
+    "name": "Android",
     "category": "Mobile",
-    "count": 2,
-    "pct": 18.2
+    "count": 1,
+    "pct": 10.0
    },
    {
     "name": "Cybersecurity",
     "category": "IT & Support",
     "count": 1,
-    "pct": 9.1
+    "pct": 10.0
    },
    {
     "name": "Data Annotation",
     "category": "AI & ML",
     "count": 1,
-    "pct": 9.1
+    "pct": 10.0
    },
    {
     "name": "Excel",
     "category": "Data & BI",
     "count": 1,
-    "pct": 9.1
-   },
-   {
-    "name": "Figma",
-    "category": "Tools & Practices",
-    "count": 1,
-    "pct": 9.1
+    "pct": 10.0
    },
    {
     "name": "Generative AI",
     "category": "AI & ML",
     "count": 1,
-    "pct": 9.1
+    "pct": 10.0
    },
    {
     "name": "Git",
     "category": "Tools & Practices",
     "count": 1,
-    "pct": 9.1
+    "pct": 10.0
    },
    {
     "name": "Help Desk Tools",
     "category": "IT & Support",
     "count": 1,
-    "pct": 9.1
+    "pct": 10.0
    },
    {
     "name": "Java",
     "category": "Languages",
     "count": 1,
-    "pct": 9.1
+    "pct": 10.0
+   },
+   {
+    "name": "JavaScript",
+    "category": "Languages",
+    "count": 1,
+    "pct": 10.0
+   },
+   {
+    "name": "Jira",
+    "category": "Tools & Practices",
+    "count": 1,
+    "pct": 10.0
    }
   ]
  }

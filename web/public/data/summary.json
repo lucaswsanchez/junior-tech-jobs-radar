@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-21T19:41:51.937051Z",
+ "generated_at": "2026-12-22T17:25:36.942716Z",
  "active_window_days": 7,
  "totals": {
   "active_jobs": 84,
-  "new_last_7_days": 10,
+  "new_last_7_days": 14,
   "pct_english": 83.3,
   "pct_remote": 100.0,
   "sources": 4,
-  "tracked_all_time": 143
+  "tracked_all_time": 145
  },
  "by_role": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "name": "QA",
-   "count": 6
+   "count": 7
   },
   {
    "name": "Data",
@@ -28,15 +28,15 @@
   },
   {
    "name": "AI/Annotation",
-   "count": 10
+   "count": 8
   },
   {
    "name": "Admin/VA",
-   "count": 15
+   "count": 17
   },
   {
    "name": "Other",
-   "count": 11
+   "count": 10
   }
  ],
  "by_language": [
@@ -76,18 +76,18 @@
  "by_source": [
   {
    "name": "Himalayas",
-   "count": 80,
+   "count": 78,
    "url": "https://himalayas.app"
+  },
+  {
+   "name": "Jobicy",
+   "count": 3,
+   "url": "https://jobicy.com"
   },
   {
    "name": "Get on Board",
    "count": 2,
    "url": "https://www.getonbrd.com"
-  },
-  {
-   "name": "Jobicy",
-   "count": 1,
-   "url": "https://jobicy.com"
   },
   {
    "name": "Remotive",
@@ -122,7 +122,7 @@
   },
   {
    "week": "2026-11-16",
-   "count": 55
+   "count": 52
   },
   {
    "week": "2026-11-23",
@@ -142,31 +142,31 @@
   },
   {
    "week": "2026-12-21",
-   "count": 1
+   "count": 6
   }
  ],
  "last_run": {
-  "started_at": "2026-12-21T19:40:24.816309Z",
-  "finished_at": "2026-12-21T19:41:51.865470Z",
+  "started_at": "2026-12-22T17:24:09.749557Z",
+  "finished_at": "2026-12-22T17:25:36.879997Z",
   "status": "success",
-  "fetched": 811,
-  "kept": 70,
-  "inserted": 0,
-  "updated": 70,
+  "fetched": 820,
+  "kept": 74,
+  "inserted": 2,
+  "updated": 72,
   "rejected": {
-   "duplicate": 27,
-   "location": 37,
-   "seniority": 621,
-   "not_tech": 56
+   "duplicate": 30,
+   "location": 39,
+   "seniority": 622,
+   "not_tech": 55
   },
   "source_stats": {
    "Get on Board": {
-    "fetched": 170,
+    "fetched": 173,
     "kept": 1
    },
    "Himalayas": {
-    "fetched": 414,
-    "kept": 67
+    "fetched": 411,
+    "kept": 69
    },
    "Remotive": {
     "fetched": 13,
@@ -176,8 +176,8 @@
     "fetched": 99
    },
    "Jobicy": {
-    "fetched": 115,
-    "kept": 1
+    "fetched": 124,
+    "kept": 3
    }
   },
   "errors": []
