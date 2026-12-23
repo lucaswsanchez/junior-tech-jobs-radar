@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-22T17:25:36.942716Z",
+ "generated_at": "2026-12-23T17:03:09.299142Z",
  "active_window_days": 7,
  "totals": {
-  "active_jobs": 84,
-  "new_last_7_days": 14,
-  "pct_english": 83.3,
+  "active_jobs": 83,
+  "new_last_7_days": 12,
+  "pct_english": 83.1,
   "pct_remote": 100.0,
   "sources": 4,
   "tracked_all_time": 145
@@ -20,7 +20,7 @@
   },
   {
    "name": "Data",
-   "count": 10
+   "count": 9
   },
   {
    "name": "IT Support",
@@ -42,7 +42,7 @@
  "by_language": [
   {
    "name": "en",
-   "count": 70
+   "count": 69
   },
   {
    "name": "es",
@@ -52,7 +52,7 @@
  "by_location_scope": [
   {
    "name": "Argentina",
-   "count": 59
+   "count": 58
   },
   {
    "name": "Worldwide",
@@ -66,7 +66,7 @@
  "by_seniority": [
   {
    "name": "Entry level",
-   "count": 82
+   "count": 81
   },
   {
    "name": "Junior",
@@ -76,7 +76,7 @@
  "by_source": [
   {
    "name": "Himalayas",
-   "count": 78,
+   "count": 77,
    "url": "https://himalayas.app"
   },
   {
@@ -146,37 +146,37 @@
   }
  ],
  "last_run": {
-  "started_at": "2026-12-22T17:24:09.749557Z",
-  "finished_at": "2026-12-22T17:25:36.879997Z",
+  "started_at": "2026-12-23T17:01:42.136686Z",
+  "finished_at": "2026-12-23T17:03:09.221435Z",
   "status": "success",
-  "fetched": 820,
-  "kept": 74,
-  "inserted": 2,
-  "updated": 72,
+  "fetched": 816,
+  "kept": 73,
+  "inserted": 0,
+  "updated": 73,
   "rejected": {
    "duplicate": 30,
    "location": 39,
-   "seniority": 622,
-   "not_tech": 55
+   "seniority": 621,
+   "not_tech": 53
   },
   "source_stats": {
    "Get on Board": {
-    "fetched": 173,
+    "fetched": 174,
     "kept": 1
    },
    "Himalayas": {
     "fetched": 411,
-    "kept": 69
+    "kept": 68
    },
    "Remotive": {
-    "fetched": 13,
+    "fetched": 12,
     "kept": 1
    },
    "RemoteOK": {
-    "fetched": 99
+    "fetched": 100
    },
    "Jobicy": {
-    "fetched": 124,
+    "fetched": 119,
     "kept": 3
    }
   },

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T17:25:36.942716Z",
- "count": 84,
+ "generated_at": "2026-12-23T17:03:09.299142Z",
+ "count": 83,
  "jobs": [
   {
    "id": "0cc930a85feb1f20",
@@ -279,23 +279,6 @@
    "skills": [
     "Linux"
    ]
-  },
-  {
-   "id": "449725e83720e299",
-   "title": "Junior Data Engineer",
-   "company": "Esko",
-   "url": "https://himalayas.app/companies/esko/jobs/junior-data-engineer?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Data",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-12-15T20:29:47Z",
-   "first_seen_at": "2026-12-16T04:39:31.768351Z",
-   "skills": []
   },
   {
    "id": "befc1d020c4b1128",
@@ -1360,6 +1343,30 @@
    ]
   },
   {
+   "id": "72d89a36d0884437",
+   "title": "Data Analyst | 100% Remote | LATAM - PH",
+   "company": "Prometeo Talent",
+   "url": "https://himalayas.app/companies/prometeo-talent/jobs/data-analyst-100-remote-latam-ph?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +44 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Data",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-19T17:02:57Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Looker",
+    "Power BI",
+    "Python",
+    "SQL",
+    "Statistics",
+    "Tableau"
+   ]
+  },
+  {
    "id": "a1c6950a62d20aff",
    "title": "Machine Learning Analyst | 100% Remote | LATAM",
    "company": "Prometeo Talent",
@@ -1383,30 +1390,6 @@
     "Snowflake",
     "Statistics",
     "scikit-learn"
-   ]
-  },
-  {
-   "id": "72d89a36d0884437",
-   "title": "Data Analyst | 100% Remote | LATAM - PH",
-   "company": "Prometeo Talent",
-   "url": "https://himalayas.app/companies/prometeo-talent/jobs/data-analyst-100-remote-latam-ph?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +44 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Data",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:02:57Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Looker",
-    "Power BI",
-    "Python",
-    "SQL",
-    "Statistics",
-    "Tableau"
    ]
   },
   {
