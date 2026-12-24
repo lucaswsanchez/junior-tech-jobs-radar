@@ -1,7 +1,32 @@
 {
- "generated_at": "2026-12-23T17:03:09.299142Z",
- "count": 83,
+ "generated_at": "2026-12-24T17:04:05.818493Z",
+ "count": 84,
  "jobs": [
+  {
+   "id": "4475619da8a2d574",
+   "title": "Junior Analyst, LATAM Healthcare Strategic Insights",
+   "company": "Oxford Economics GmbH",
+   "url": "https://himalayas.app/companies/oxford-economics-gmbh/jobs/junior-analyst-latam-healthcare-strategic-insights?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, Bolivia, Colombia, Ecuador",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Other",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-24T13:09:49Z",
+   "first_seen_at": "2026-12-24T17:02:38.701271Z",
+   "skills": [
+    "Excel",
+    "Power BI",
+    "Python",
+    "R",
+    "SQL",
+    "Statistics",
+    "Tableau"
+   ]
+  },
   {
    "id": "0cc930a85feb1f20",
    "title": "Customer Support Specialist",
@@ -333,6 +358,25 @@
    "language": "en",
    "published_at": "2026-12-13T17:00:56Z",
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Data Annotation"
+   ]
+  },
+  {
+   "id": "b7c0f1de9d195c16",
+   "title": "Language Alignment & Resource Partner (Brazilian Portuguese) - Freelance AI Trai",
+   "company": "Invisible Technologies",
+   "url": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-brazilian-portuguese-freelance-ai-trai?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "AI/Annotation",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-13T17:00:40Z",
+   "first_seen_at": "2026-11-19T17:00:34.033337Z",
    "skills": [
     "Data Annotation"
    ]
@@ -729,37 +773,6 @@
    "skills": []
   },
   {
-   "id": "cd1df5f800876cd2",
-   "title": "Junior Software Engineer (Argentina)",
-   "company": "Sezzle",
-   "url": "https://himalayas.app/companies/sezzle/jobs/junior-software-engineer-argentina-3567633657?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Development",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-12-04T15:27:49Z",
-   "first_seen_at": "2026-12-04T18:44:46.398044Z",
-   "skills": [
-    "AWS",
-    "CI/CD",
-    "Elasticsearch",
-    "Git",
-    "Go",
-    "Kubernetes",
-    "LLMs",
-    "MySQL",
-    "PostgreSQL",
-    "Python",
-    "React",
-    "React Native",
-    "TypeScript"
-   ]
-  },
-  {
    "id": "1a199c27a5144021",
    "title": "AI Data Quality Analyst",
    "company": "Alignerr",
@@ -1144,6 +1157,23 @@
    "skills": []
   },
   {
+   "id": "38e10d5de5c86301",
+   "title": "Telecommunications Customer Support Specialist",
+   "company": "micro1",
+   "url": "https://himalayas.app/companies/micro1/jobs/telecommunications-customer-support-specialist?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-20T11:20:39Z",
+   "first_seen_at": "2026-11-20T18:20:43.832903Z",
+   "skills": []
+  },
+  {
    "id": "eea6aa68cf03d673",
    "title": "SAS Programmer I",
    "company": "PSI CRO",
@@ -1414,26 +1444,6 @@
    ]
   },
   {
-   "id": "df497e687f6a0afe",
-   "title": "Admin and data analyst Assistant (ZM0625)",
-   "company": "Virtual Talent Latam",
-   "url": "https://himalayas.app/companies/virtual-talent-latam/jobs/admin-and-data-analyst-assistant-zm0625?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +44 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:02:46Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Excel",
-    "Statistics"
-   ]
-  },
-  {
    "id": "27b3213d17256478",
    "title": "React Developer Jr.",
    "company": "Flux IT",
@@ -1470,6 +1480,26 @@
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
    "skills": [
     "Figma"
+   ]
+  },
+  {
+   "id": "df497e687f6a0afe",
+   "title": "Admin and data analyst Assistant (ZM0625)",
+   "company": "Virtual Talent Latam",
+   "url": "https://himalayas.app/companies/virtual-talent-latam/jobs/admin-and-data-analyst-assistant-zm0625?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +44 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-19T17:02:46Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Excel",
+    "Statistics"
    ]
   },
   {
@@ -1695,25 +1725,6 @@
    "seniority": "Entry level",
    "language": "en",
    "published_at": "2026-10-24T02:16:00Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Help Desk Tools"
-   ]
-  },
-  {
-   "id": "90afbecfae7ed9f3",
-   "title": "Customer Support Specialist – AI Assisted",
-   "company": "Hire Hangar",
-   "url": "https://himalayas.app/companies/hire-hangar/jobs/customer-support-specialist-ai-assisted?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +8 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-10-18T03:09:26Z",
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
    "skills": [
     "Help Desk Tools"
