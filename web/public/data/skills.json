@@ -1,189 +1,189 @@
 {
- "generated_at": "2026-12-24T17:04:05.818493Z",
+ "generated_at": "2026-12-25T17:06:12.794706Z",
  "top_n": 15,
  "overall": [
+  {
+   "name": "SQL",
+   "category": "Languages",
+   "count": 18,
+   "pct": 20.5
+  },
   {
    "name": "Python",
    "category": "Languages",
    "count": 17,
-   "pct": 20.2
-  },
-  {
-   "name": "SQL",
-   "category": "Languages",
-   "count": 16,
-   "pct": 19.0
+   "pct": 19.3
   },
   {
    "name": "Excel",
    "category": "Data & BI",
    "count": 11,
-   "pct": 13.1
+   "pct": 12.5
+  },
+  {
+   "name": "Git",
+   "category": "Tools & Practices",
+   "count": 11,
+   "pct": 12.5
   },
   {
    "name": "Linux",
    "category": "Cloud & DevOps",
    "count": 11,
-   "pct": 13.1
+   "pct": 12.5
   },
   {
-   "name": "Git",
-   "category": "Tools & Practices",
+   "name": "JavaScript",
+   "category": "Languages",
    "count": 10,
-   "pct": 11.9
+   "pct": 11.4
   },
   {
    "name": "Data Annotation",
    "category": "AI & ML",
    "count": 9,
-   "pct": 10.7
-  },
-  {
-   "name": "JavaScript",
-   "category": "Languages",
-   "count": 9,
-   "pct": 10.7
+   "pct": 10.2
   },
   {
    "name": "CSS",
    "category": "Frontend",
    "count": 8,
-   "pct": 9.5
+   "pct": 9.1
   },
   {
    "name": "HTML",
    "category": "Frontend",
    "count": 8,
-   "pct": 9.5
+   "pct": 9.1
   },
   {
    "name": "Agile/Scrum",
    "category": "Tools & Practices",
    "count": 7,
-   "pct": 8.3
+   "pct": 8.0
+  },
+  {
+   "name": "Machine Learning",
+   "category": "AI & ML",
+   "count": 7,
+   "pct": 8.0
   },
   {
    "name": "Statistics",
    "category": "Data & BI",
    "count": 7,
-   "pct": 8.3
-  },
-  {
-   "name": "Machine Learning",
-   "category": "AI & ML",
-   "count": 6,
-   "pct": 7.1
+   "pct": 8.0
   },
   {
    "name": "AWS",
    "category": "Cloud & DevOps",
    "count": 5,
-   "pct": 6.0
+   "pct": 5.7
   },
   {
    "name": "CI/CD",
    "category": "Cloud & DevOps",
    "count": 5,
-   "pct": 6.0
+   "pct": 5.7
   },
   {
    "name": "Cybersecurity",
    "category": "IT & Support",
    "count": 5,
-   "pct": 6.0
+   "pct": 5.7
   }
  ],
  "by_role": {
   "Development": [
    {
+    "name": "Git",
+    "category": "Tools & Practices",
+    "count": 7,
+    "pct": 35.0
+   },
+   {
+    "name": "JavaScript",
+    "category": "Languages",
+    "count": 7,
+    "pct": 35.0
+   },
+   {
     "name": "CSS",
     "category": "Frontend",
     "count": 6,
-    "pct": 33.3
-   },
-   {
-    "name": "Git",
-    "category": "Tools & Practices",
-    "count": 6,
-    "pct": 33.3
+    "pct": 30.0
    },
    {
     "name": "HTML",
     "category": "Frontend",
     "count": 6,
-    "pct": 33.3
-   },
-   {
-    "name": "JavaScript",
-    "category": "Languages",
-    "count": 6,
-    "pct": 33.3
+    "pct": 30.0
    },
    {
     "name": "Python",
     "category": "Languages",
     "count": 6,
-    "pct": 33.3
+    "pct": 30.0
    },
    {
     "name": "CI/CD",
     "category": "Cloud & DevOps",
     "count": 5,
-    "pct": 27.8
+    "pct": 25.0
+   },
+   {
+    "name": "React",
+    "category": "Frontend",
+    "count": 5,
+    "pct": 25.0
    },
    {
     "name": "PHP",
     "category": "Languages",
     "count": 4,
-    "pct": 22.2
+    "pct": 20.0
    },
    {
-    "name": "React",
-    "category": "Frontend",
+    "name": "SQL",
+    "category": "Languages",
     "count": 4,
-    "pct": 22.2
+    "pct": 20.0
    },
    {
     "name": "Agile/Scrum",
     "category": "Tools & Practices",
     "count": 3,
-    "pct": 16.7
+    "pct": 15.0
    },
    {
     "name": "GCP",
     "category": "Cloud & DevOps",
     "count": 3,
-    "pct": 16.7
+    "pct": 15.0
    },
    {
     "name": "Linux",
     "category": "Cloud & DevOps",
     "count": 3,
-    "pct": 16.7
-   },
-   {
-    "name": "SQL",
-    "category": "Languages",
-    "count": 3,
-    "pct": 16.7
+    "pct": 15.0
    },
    {
     "name": "TypeScript",
     "category": "Languages",
     "count": 3,
-    "pct": 16.7
+    "pct": 15.0
    },
    {
     "name": "AWS",
     "category": "Cloud & DevOps",
     "count": 2,
-    "pct": 11.1
+    "pct": 10.0
    },
    {
     "name": "Azure",
     "category": "Cloud & DevOps",
     "count": 2,
-    "pct": 11.1
+    "pct": 10.0
    }
   ],
   "QA": [
@@ -524,92 +524,92 @@
    {
     "name": "SQL",
     "category": "Languages",
-    "count": 4,
-    "pct": 36.4
+    "count": 5,
+    "pct": 38.5
    },
    {
     "name": "Linux",
     "category": "Cloud & DevOps",
     "count": 3,
-    "pct": 27.3
+    "pct": 23.1
    },
    {
     "name": "Python",
     "category": "Languages",
     "count": 3,
-    "pct": 27.3
+    "pct": 23.1
    },
    {
     "name": "AWS",
     "category": "Cloud & DevOps",
     "count": 2,
-    "pct": 18.2
+    "pct": 15.4
    },
    {
     "name": "Agile/Scrum",
     "category": "Tools & Practices",
     "count": 2,
-    "pct": 18.2
+    "pct": 15.4
    },
    {
     "name": "Excel",
     "category": "Data & BI",
     "count": 2,
-    "pct": 18.2
+    "pct": 15.4
+   },
+   {
+    "name": "Machine Learning",
+    "category": "AI & ML",
+    "count": 2,
+    "pct": 15.4
    },
    {
     "name": "Power BI",
     "category": "Data & BI",
     "count": 2,
-    "pct": 18.2
+    "pct": 15.4
    },
    {
     "name": "Tableau",
     "category": "Data & BI",
     "count": 2,
-    "pct": 18.2
+    "pct": 15.4
    },
    {
     "name": "Android",
     "category": "Mobile",
     "count": 1,
-    "pct": 9.1
+    "pct": 7.7
    },
    {
     "name": "Cybersecurity",
     "category": "IT & Support",
     "count": 1,
-    "pct": 9.1
+    "pct": 7.7
    },
    {
     "name": "Data Annotation",
     "category": "AI & ML",
     "count": 1,
-    "pct": 9.1
+    "pct": 7.7
    },
    {
     "name": "Generative AI",
     "category": "AI & ML",
     "count": 1,
-    "pct": 9.1
+    "pct": 7.7
    },
    {
     "name": "Git",
     "category": "Tools & Practices",
     "count": 1,
-    "pct": 9.1
+    "pct": 7.7
    },
    {
     "name": "Help Desk Tools",
     "category": "IT & Support",
     "count": 1,
-    "pct": 9.1
-   },
-   {
-    "name": "Java",
-    "category": "Languages",
-    "count": 1,
-    "pct": 9.1
+    "pct": 7.7
    }
   ]
  }

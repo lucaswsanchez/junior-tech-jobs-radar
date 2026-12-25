@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-24T17:04:05.818493Z",
+ "generated_at": "2026-12-25T17:06:12.794706Z",
  "active_window_days": 7,
  "totals": {
-  "active_jobs": 84,
-  "new_last_7_days": 12,
-  "pct_english": 83.3,
+  "active_jobs": 88,
+  "new_last_7_days": 15,
+  "pct_english": 83.0,
   "pct_remote": 100.0,
   "sources": 4,
-  "tracked_all_time": 146
+  "tracked_all_time": 150
  },
  "by_role": [
   {
    "name": "Development",
-   "count": 18
+   "count": 20
   },
   {
    "name": "QA",
@@ -36,27 +36,27 @@
   },
   {
    "name": "Other",
-   "count": 11
+   "count": 13
   }
  ],
  "by_language": [
   {
    "name": "en",
-   "count": 70
+   "count": 73
   },
   {
    "name": "es",
-   "count": 14
+   "count": 15
   }
  ],
  "by_location_scope": [
   {
    "name": "Argentina",
-   "count": 57
+   "count": 60
   },
   {
    "name": "Worldwide",
-   "count": 26
+   "count": 27
   },
   {
    "name": "LATAM",
@@ -66,7 +66,7 @@
  "by_seniority": [
   {
    "name": "Entry level",
-   "count": 82
+   "count": 86
   },
   {
    "name": "Junior",
@@ -76,7 +76,7 @@
  "by_source": [
   {
    "name": "Himalayas",
-   "count": 78,
+   "count": 82,
    "url": "https://himalayas.app"
   },
   {
@@ -142,31 +142,31 @@
   },
   {
    "week": "2026-12-21",
-   "count": 7
+   "count": 11
   }
  ],
  "last_run": {
-  "started_at": "2026-12-24T17:02:38.701271Z",
-  "finished_at": "2026-12-24T17:04:05.742178Z",
+  "started_at": "2026-12-25T17:04:44.979723Z",
+  "finished_at": "2026-12-25T17:06:12.672170Z",
   "status": "success",
-  "fetched": 797,
-  "kept": 68,
-  "inserted": 1,
+  "fetched": 796,
+  "kept": 71,
+  "inserted": 4,
   "updated": 67,
   "rejected": {
-   "duplicate": 28,
-   "location": 36,
-   "seniority": 614,
-   "not_tech": 51
+   "duplicate": 20,
+   "location": 38,
+   "seniority": 618,
+   "not_tech": 49
   },
   "source_stats": {
    "Get on Board": {
-    "fetched": 162,
+    "fetched": 161,
     "kept": 1
    },
    "Himalayas": {
     "fetched": 410,
-    "kept": 64
+    "kept": 67
    },
    "Remotive": {
     "fetched": 12,

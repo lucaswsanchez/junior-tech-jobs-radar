@@ -1,7 +1,93 @@
 {
- "generated_at": "2026-12-24T17:04:05.818493Z",
- "count": 84,
+ "generated_at": "2026-12-25T17:06:12.794706Z",
+ "count": 88,
  "jobs": [
+  {
+   "id": "53adbba0621f16fc",
+   "title": "Junior Product Manager | Remote (LATAM) 🏕️📋",
+   "company": "Atomic HR",
+   "url": "https://himalayas.app/companies/atomic-hr/jobs/junior-product-manager-remote-latam?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +11 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Other",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-25T08:03:26Z",
+   "first_seen_at": "2026-12-25T17:04:44.979723Z",
+   "skills": [
+    "SQL"
+   ]
+  },
+  {
+   "id": "30cc24b1c625f5f4",
+   "title": "Join the G2i Talent Pool",
+   "company": "G2i Inc.",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/join-the-g2i-talent-pool?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Worldwide",
+   "location_scope": "Worldwide",
+   "remote": true,
+   "role_type": "Other",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-25T03:30:58Z",
+   "first_seen_at": "2026-12-25T17:04:44.979723Z",
+   "skills": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "id": "23b93ce0b00b9470",
+   "title": "Desarrollador Java/Quarkus Junior",
+   "company": "Softtek",
+   "url": "https://himalayas.app/companies/softtek/jobs/desarrollador-java-quarkus-junior?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Development",
+   "seniority": "Entry level",
+   "language": "es",
+   "published_at": "2026-12-24T22:59:21Z",
+   "first_seen_at": "2026-12-25T17:04:44.979723Z",
+   "skills": [
+    "Docker",
+    "Git",
+    "Java"
+   ]
+  },
+  {
+   "id": "a9958bf27a68fbcf",
+   "title": "Junior Rails Engineer | Payments & Reservations Software | Remote (LATAM) 💳🏕️",
+   "company": "Atomic HR",
+   "url": "https://himalayas.app/companies/atomic-hr/jobs/junior-rails-engineer-payments-reservations-software-remote-latam?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +11 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Development",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-24T21:09:28Z",
+   "first_seen_at": "2026-12-25T17:04:44.979723Z",
+   "skills": [
+    "GraphQL",
+    "JavaScript",
+    "Jest",
+    "PostgreSQL",
+    "React",
+    "Redis",
+    "Ruby",
+    "Ruby on Rails",
+    "SQL"
+   ]
+  },
   {
    "id": "4475619da8a2d574",
    "title": "Junior Analyst, LATAM Healthcare Strategic Insights",
