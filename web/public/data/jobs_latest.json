@@ -1,7 +1,67 @@
 {
- "generated_at": "2026-12-25T17:06:12.794706Z",
+ "generated_at": "2026-12-26T16:03:21.565313Z",
  "count": 88,
  "jobs": [
+  {
+   "id": "7ed5cea54610426c",
+   "title": "Software Engineer - Python - Cloud - graduate level",
+   "company": "Canonical",
+   "url": "https://jobicy.com/jobs/171835-software-engineer-python-cloud-graduate-level-2",
+   "source": "Jobicy",
+   "source_url": "https://jobicy.com",
+   "location": "LATAM, Canada, USA",
+   "location_scope": "LATAM",
+   "remote": true,
+   "role_type": "Development",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-26T12:36:54Z",
+   "first_seen_at": "2026-12-26T16:01:53.381600Z",
+   "skills": [
+    "CI/CD",
+    "Linux",
+    "Python"
+   ]
+  },
+  {
+   "id": "df497e687f6a0afe",
+   "title": "Admin and data analyst Assistant (ZM0625)",
+   "company": "Virtual Talent Latam",
+   "url": "https://himalayas.app/companies/virtual-talent-latam/jobs/admin-and-data-analyst-assistant-zm0625?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +44 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-25T21:31:53Z",
+   "first_seen_at": "2026-11-19T00:45:46.577240Z",
+   "skills": [
+    "Excel",
+    "Statistics"
+   ]
+  },
+  {
+   "id": "87c5139caa836620",
+   "title": "Internship",
+   "company": "Acklen Avenue",
+   "url": "https://himalayas.app/companies/acklen-avenue/jobs/internship?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina, +16 countries",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "QA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-12-25T19:30:38Z",
+   "first_seen_at": "2026-11-24T20:29:50.690564Z",
+   "skills": [
+    "Agile/Scrum"
+   ]
+  },
   {
    "id": "53adbba0621f16fc",
    "title": "Junior Product Manager | Remote (LATAM) 🏕️📋",
@@ -1088,6 +1148,27 @@
    ]
   },
   {
+   "id": "7f3654488f1ef183",
+   "title": "Audit Assistant",
+   "company": "Pavago",
+   "url": "https://himalayas.app/companies/pavago/jobs/audit-assistant-6139175479?utm_source=api",
+   "source": "Himalayas",
+   "source_url": "https://himalayas.app",
+   "location": "Argentina",
+   "location_scope": "Argentina",
+   "remote": true,
+   "role_type": "Admin/VA",
+   "seniority": "Entry level",
+   "language": "en",
+   "published_at": "2026-11-22T16:59:29Z",
+   "first_seen_at": "2026-12-26T16:01:53.381600Z",
+   "skills": [
+    "Excel",
+    "Google Sheets",
+    "SAP"
+   ]
+  },
+  {
    "id": "5c67bd143ed0b925",
    "title": "Crawler Jr.",
    "company": "We are Tims",
@@ -1188,23 +1269,6 @@
    "skills": [
     "Excel"
    ]
-  },
-  {
-   "id": "36f6812ffc449266",
-   "title": "Image Edit QA Reviewer (Photoshop), AI Training (USD 1.5/task)",
-   "company": "RustLabs",
-   "url": "https://himalayas.app/companies/rustlabs/jobs/image-edit-qa-reviewer-photoshop-ai-training-usd-1-5-task?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +11 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "AI/Annotation",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-21T04:31:26Z",
-   "first_seen_at": "2026-11-21T17:07:02.874734Z",
-   "skills": []
   },
   {
    "id": "36f47f7a6db74c35",
@@ -1395,25 +1459,6 @@
    "skills": []
   },
   {
-   "id": "87c5139caa836620",
-   "title": "Internship",
-   "company": "Acklen Avenue",
-   "url": "https://himalayas.app/companies/acklen-avenue/jobs/internship?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +16 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "QA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:03:23Z",
-   "first_seen_at": "2026-11-24T20:29:50.690564Z",
-   "skills": [
-    "Agile/Scrum"
-   ]
-  },
-  {
    "id": "cc5f4ab33167afd9",
    "title": "Remote Client Support Representative",
    "company": "Sweetcarolinatravels",
@@ -1566,26 +1611,6 @@
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
    "skills": [
     "Figma"
-   ]
-  },
-  {
-   "id": "df497e687f6a0afe",
-   "title": "Admin and data analyst Assistant (ZM0625)",
-   "company": "Virtual Talent Latam",
-   "url": "https://himalayas.app/companies/virtual-talent-latam/jobs/admin-and-data-analyst-assistant-zm0625?utm_source=api",
-   "source": "Himalayas",
-   "source_url": "https://himalayas.app",
-   "location": "Argentina, +44 countries",
-   "location_scope": "Argentina",
-   "remote": true,
-   "role_type": "Admin/VA",
-   "seniority": "Entry level",
-   "language": "en",
-   "published_at": "2026-11-19T17:02:46Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "Excel",
-    "Statistics"
    ]
   },
   {
@@ -1814,28 +1839,6 @@
    "first_seen_at": "2026-11-19T00:45:46.577240Z",
    "skills": [
     "Help Desk Tools"
-   ]
-  },
-  {
-   "id": "415a4883b870251a",
-   "title": "WordPress Content Publishing Specialist / Junior Front-end D",
-   "company": "Josh Brown Consulting",
-   "url": "https://www.getonbrd.com/jobs/wordpress-content-publishing-specialist-junior-front-end-d-josh-brown-consulting-remote",
-   "source": "Get on Board",
-   "source_url": "https://www.getonbrd.com",
-   "location": "Worldwide",
-   "location_scope": "Worldwide",
-   "remote": true,
-   "role_type": "Development",
-   "seniority": "Junior",
-   "language": "en",
-   "published_at": "2026-08-19T11:57:07Z",
-   "first_seen_at": "2026-11-19T00:45:46.577240Z",
-   "skills": [
-    "CSS",
-    "HTML",
-    "JavaScript",
-    "PHP"
    ]
   }
  ]

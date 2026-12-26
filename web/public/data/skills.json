@@ -1,7 +1,13 @@
 {
- "generated_at": "2026-12-25T17:06:12.794706Z",
+ "generated_at": "2026-12-26T16:03:21.565313Z",
  "top_n": 15,
  "overall": [
+  {
+   "name": "Python",
+   "category": "Languages",
+   "count": 18,
+   "pct": 20.5
+  },
   {
    "name": "SQL",
    "category": "Languages",
@@ -9,16 +15,16 @@
    "pct": 20.5
   },
   {
-   "name": "Python",
-   "category": "Languages",
-   "count": 17,
-   "pct": 19.3
-  },
-  {
    "name": "Excel",
    "category": "Data & BI",
-   "count": 11,
-   "pct": 12.5
+   "count": 12,
+   "pct": 13.6
+  },
+  {
+   "name": "Linux",
+   "category": "Cloud & DevOps",
+   "count": 12,
+   "pct": 13.6
   },
   {
    "name": "Git",
@@ -27,38 +33,32 @@
    "pct": 12.5
   },
   {
-   "name": "Linux",
-   "category": "Cloud & DevOps",
-   "count": 11,
-   "pct": 12.5
-  },
-  {
-   "name": "JavaScript",
-   "category": "Languages",
-   "count": 10,
-   "pct": 11.4
-  },
-  {
    "name": "Data Annotation",
    "category": "AI & ML",
    "count": 9,
    "pct": 10.2
   },
   {
-   "name": "CSS",
-   "category": "Frontend",
-   "count": 8,
-   "pct": 9.1
-  },
-  {
-   "name": "HTML",
-   "category": "Frontend",
-   "count": 8,
-   "pct": 9.1
+   "name": "JavaScript",
+   "category": "Languages",
+   "count": 9,
+   "pct": 10.2
   },
   {
    "name": "Agile/Scrum",
    "category": "Tools & Practices",
+   "count": 7,
+   "pct": 8.0
+  },
+  {
+   "name": "CSS",
+   "category": "Frontend",
+   "count": 7,
+   "pct": 8.0
+  },
+  {
+   "name": "HTML",
+   "category": "Frontend",
    "count": 7,
    "pct": 8.0
   },
@@ -75,13 +75,13 @@
    "pct": 8.0
   },
   {
-   "name": "AWS",
+   "name": "CI/CD",
    "category": "Cloud & DevOps",
-   "count": 5,
-   "pct": 5.7
+   "count": 6,
+   "pct": 6.8
   },
   {
-   "name": "CI/CD",
+   "name": "AWS",
    "category": "Cloud & DevOps",
    "count": 5,
    "pct": 5.7
@@ -102,32 +102,32 @@
     "pct": 35.0
    },
    {
-    "name": "JavaScript",
+    "name": "Python",
     "category": "Languages",
     "count": 7,
     "pct": 35.0
    },
    {
-    "name": "CSS",
-    "category": "Frontend",
+    "name": "CI/CD",
+    "category": "Cloud & DevOps",
     "count": 6,
     "pct": 30.0
    },
    {
-    "name": "HTML",
-    "category": "Frontend",
-    "count": 6,
-    "pct": 30.0
-   },
-   {
-    "name": "Python",
+    "name": "JavaScript",
     "category": "Languages",
     "count": 6,
     "pct": 30.0
    },
    {
-    "name": "CI/CD",
-    "category": "Cloud & DevOps",
+    "name": "CSS",
+    "category": "Frontend",
+    "count": 5,
+    "pct": 25.0
+   },
+   {
+    "name": "HTML",
+    "category": "Frontend",
     "count": 5,
     "pct": 25.0
    },
@@ -138,8 +138,8 @@
     "pct": 25.0
    },
    {
-    "name": "PHP",
-    "category": "Languages",
+    "name": "Linux",
+    "category": "Cloud & DevOps",
     "count": 4,
     "pct": 20.0
    },
@@ -162,8 +162,8 @@
     "pct": 15.0
    },
    {
-    "name": "Linux",
-    "category": "Cloud & DevOps",
+    "name": "PHP",
+    "category": "Languages",
     "count": 3,
     "pct": 15.0
    },
@@ -443,81 +443,87 @@
     "name": "Data Annotation",
     "category": "AI & ML",
     "count": 6,
-    "pct": 66.7
+    "pct": 75.0
    }
   ],
   "Admin/VA": [
    {
     "name": "Excel",
     "category": "Data & BI",
-    "count": 4,
-    "pct": 23.5
+    "count": 5,
+    "pct": 27.8
    },
    {
     "name": "Help Desk Tools",
     "category": "IT & Support",
     "count": 3,
-    "pct": 17.6
+    "pct": 16.7
+   },
+   {
+    "name": "Google Sheets",
+    "category": "Data & BI",
+    "count": 2,
+    "pct": 11.1
    },
    {
     "name": "Linux",
     "category": "Cloud & DevOps",
     "count": 2,
-    "pct": 11.8
+    "pct": 11.1
    },
    {
     "name": "CSS",
     "category": "Frontend",
     "count": 1,
-    "pct": 5.9
+    "pct": 5.6
    },
    {
     "name": "Git",
     "category": "Tools & Practices",
     "count": 1,
-    "pct": 5.9
-   },
-   {
-    "name": "Google Sheets",
-    "category": "Data & BI",
-    "count": 1,
-    "pct": 5.9
+    "pct": 5.6
    },
    {
     "name": "HTML",
     "category": "Frontend",
     "count": 1,
-    "pct": 5.9
+    "pct": 5.6
    },
    {
     "name": "Kubernetes",
     "category": "Cloud & DevOps",
     "count": 1,
-    "pct": 5.9
+    "pct": 5.6
    },
    {
     "name": "MySQL",
     "category": "Databases",
     "count": 1,
-    "pct": 5.9
+    "pct": 5.6
    },
    {
     "name": "PHP",
     "category": "Languages",
     "count": 1,
-    "pct": 5.9
+    "pct": 5.6
+   },
+   {
+    "name": "SAP",
+    "category": "Tools & Practices",
+    "count": 1,
+    "pct": 5.6
    },
    {
     "name": "SQL",
     "category": "Languages",
     "count": 1,
-    "pct": 5.9
+    "pct": 5.6
    },
    {
     "name": "Statistics",
     "category": "Data & BI",
     "count": 1,
-    "pct": 5.9
+    "pct": 5.6
    }
   ],
   "Other": [
